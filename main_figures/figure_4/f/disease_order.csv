@@ -1,0 +1,25 @@
+disease,rank
+"lung cancer (incl. adenocarcinoma, NSCLC)",1
+glioblastoma,2
+colorectal cancer,3
+breast cancer,4
+hepatocellular carcinoma,5
+acute myeloid leukemia,6
+prostate cancer,7
+plasma cell myeloma,8
+COVID-19,9
+Crohn disease,10
+Alzheimer disease,11
+melanoma,12
+B-cell chronic lymphocytic leukemia,13
+acute lymphoblastic leukemia,14
+ulcerative colitis,15
+psoriasis,16
+type 1 diabetes mellitus,17
+tuberculosis,18
+pancreatic ductal adenocarcinoma,19
+Parkinson disease,20
+medulloblastoma,21
+multiple sclerosis,22
+gastric cancer,23
+type 2 diabetes mellitus,24

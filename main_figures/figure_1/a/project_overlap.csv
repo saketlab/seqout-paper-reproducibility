@@ -1,0 +1,41 @@
+archives,projects,exclusive
+ENA + SRA,521666,yes
+ENA,234708,yes
+ENA + GEO + SRA,144744,yes
+ENA + GEO,56477,yes
+AE + ENA + GEO,46813,yes
+GEO,23880,yes
+GSA,21025,yes
+DRA + ENA + SRA,16707,yes
+SRA,14274,yes
+AE,11405,yes
+AE + ENA + GEO + SRA,10390,yes
+AE + ENA + SRA,9322,yes
+AE + GEO,1440,yes
+GEO + SRA,880,yes
+DRA,662,yes
+AE + GEO + SRA,510,yes
+DRA + ENA,447,yes
+AE + ENA,374,yes
+ENA + GEA,326,yes
+DRA + ENA + GEA + SRA,277,yes
+DRA + SRA,226,yes
+ENA + GSA + SRA,58,yes
+AE + SRA,46,yes
+AE + DRA + ENA + SRA,19,yes
+DRA + GEA,17,yes
+GEA,9,yes
+DRA + ENA + GEA,9,yes
+DRA + ENA + GEO + SRA,3,yes
+DRA + GEA + SRA,3,yes
+ENA + GEA + SRA,1,yes
+AE + DRA + ENA + GEO + SRA,1,yes
+
+archive,total projects,
+ENA,1042342,
+SRA,719127,
+GEO,285138,
+AE,80320,
+GSA,21083,
+DRA,18371,
+GEA,642,

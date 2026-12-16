@@ -1,0 +1,329 @@
+organism,tissue_system,assay_family,samples
+Homo sapiens,Blood,Amplicon / metagenomics,24243
+Homo sapiens,Blood,Bulk RNA-seq,394305
+Homo sapiens,Blood,ChIP / protein-DNA,29430
+Homo sapiens,Blood,Chromatin accessibility,19612
+Homo sapiens,Blood,DNA methylation,140478
+Homo sapiens,Blood,Expression array,28495
+Homo sapiens,Blood,Genome / exome,100821
+Homo sapiens,Blood,Hi-C / 3D genome,3103
+Homo sapiens,Blood,Other,62297
+Homo sapiens,Blood,Single-cell / nucleus RNA,191170
+Homo sapiens,Blood,Small RNA,48570
+Homo sapiens,Bone marrow and lymphoid organs,Amplicon / metagenomics,4306
+Homo sapiens,Bone marrow and lymphoid organs,Bulk RNA-seq,86781
+Homo sapiens,Bone marrow and lymphoid organs,ChIP / protein-DNA,7531
+Homo sapiens,Bone marrow and lymphoid organs,Chromatin accessibility,13088
+Homo sapiens,Bone marrow and lymphoid organs,DNA methylation,11729
+Homo sapiens,Bone marrow and lymphoid organs,Expression array,6323
+Homo sapiens,Bone marrow and lymphoid organs,Genome / exome,13094
+Homo sapiens,Bone marrow and lymphoid organs,Hi-C / 3D genome,265
+Homo sapiens,Bone marrow and lymphoid organs,Other,9888
+Homo sapiens,Bone marrow and lymphoid organs,Single-cell / nucleus RNA,51421
+Homo sapiens,Bone marrow and lymphoid organs,Small RNA,5812
+Homo sapiens,Embryo and stem cells,Amplicon / metagenomics,461
+Homo sapiens,Embryo and stem cells,Bulk RNA-seq,14135
+Homo sapiens,Embryo and stem cells,ChIP / protein-DNA,1942
+Homo sapiens,Embryo and stem cells,Chromatin accessibility,1685
+Homo sapiens,Embryo and stem cells,DNA methylation,3265
+Homo sapiens,Embryo and stem cells,Expression array,1383
+Homo sapiens,Embryo and stem cells,Genome / exome,2502
+Homo sapiens,Embryo and stem cells,Hi-C / 3D genome,165
+Homo sapiens,Embryo and stem cells,Other,6162
+Homo sapiens,Embryo and stem cells,Single-cell / nucleus RNA,30953
+Homo sapiens,Embryo and stem cells,Small RNA,1167
+Homo sapiens,Eye,Amplicon / metagenomics,127
+Homo sapiens,Eye,Bulk RNA-seq,6301
+Homo sapiens,Eye,ChIP / protein-DNA,777
+Homo sapiens,Eye,Chromatin accessibility,293
+Homo sapiens,Eye,DNA methylation,974
+Homo sapiens,Eye,Expression array,438
+Homo sapiens,Eye,Genome / exome,473
+Homo sapiens,Eye,Hi-C / 3D genome,36
+Homo sapiens,Eye,Other,620
+Homo sapiens,Eye,Single-cell / nucleus RNA,12324
+Homo sapiens,Eye,Small RNA,569
+Homo sapiens,Gastrointestinal tract,Amplicon / metagenomics,41624
+Homo sapiens,Gastrointestinal tract,Bulk RNA-seq,85721
+Homo sapiens,Gastrointestinal tract,ChIP / protein-DNA,6013
+Homo sapiens,Gastrointestinal tract,Chromatin accessibility,1254
+Homo sapiens,Gastrointestinal tract,DNA methylation,21535
+Homo sapiens,Gastrointestinal tract,Expression array,11146
+Homo sapiens,Gastrointestinal tract,Genome / exome,26256
+Homo sapiens,Gastrointestinal tract,Hi-C / 3D genome,370
+Homo sapiens,Gastrointestinal tract,Other,19668
+Homo sapiens,Gastrointestinal tract,Single-cell / nucleus RNA,24255
+Homo sapiens,Gastrointestinal tract,Small RNA,9451
+Homo sapiens,Heart and vessels,Amplicon / metagenomics,286
+Homo sapiens,Heart and vessels,Bulk RNA-seq,29837
+Homo sapiens,Heart and vessels,ChIP / protein-DNA,3640
+Homo sapiens,Heart and vessels,Chromatin accessibility,1262
+Homo sapiens,Heart and vessels,DNA methylation,1093
+Homo sapiens,Heart and vessels,Expression array,755
+Homo sapiens,Heart and vessels,Genome / exome,1284
+Homo sapiens,Heart and vessels,Hi-C / 3D genome,283
+Homo sapiens,Heart and vessels,Other,2705
+Homo sapiens,Heart and vessels,Single-cell / nucleus RNA,8824
+Homo sapiens,Heart and vessels,Small RNA,1708
+Homo sapiens,Kidney and urinary tract,Amplicon / metagenomics,6189
+Homo sapiens,Kidney and urinary tract,Bulk RNA-seq,35125
+Homo sapiens,Kidney and urinary tract,ChIP / protein-DNA,2732
+Homo sapiens,Kidney and urinary tract,Chromatin accessibility,857
+Homo sapiens,Kidney and urinary tract,DNA methylation,4576
+Homo sapiens,Kidney and urinary tract,Expression array,3067
+Homo sapiens,Kidney and urinary tract,Genome / exome,5410
+Homo sapiens,Kidney and urinary tract,Hi-C / 3D genome,466
+Homo sapiens,Kidney and urinary tract,Other,15133
+Homo sapiens,Kidney and urinary tract,Single-cell / nucleus RNA,9974
+Homo sapiens,Kidney and urinary tract,Small RNA,4478
+Homo sapiens,Liver and biliary,Amplicon / metagenomics,1268
+Homo sapiens,Liver and biliary,Bulk RNA-seq,55037
+Homo sapiens,Liver and biliary,ChIP / protein-DNA,3187
+Homo sapiens,Liver and biliary,Chromatin accessibility,2914
+Homo sapiens,Liver and biliary,DNA methylation,9213
+Homo sapiens,Liver and biliary,Expression array,3933
+Homo sapiens,Liver and biliary,Genome / exome,6844
+Homo sapiens,Liver and biliary,Hi-C / 3D genome,81
+Homo sapiens,Liver and biliary,Other,7768
+Homo sapiens,Liver and biliary,Single-cell / nucleus RNA,22045
+Homo sapiens,Liver and biliary,Small RNA,5541
+Homo sapiens,Lung and airway,Amplicon / metagenomics,7131
+Homo sapiens,Lung and airway,Bulk RNA-seq,100665
+Homo sapiens,Lung and airway,ChIP / protein-DNA,3619
+Homo sapiens,Lung and airway,Chromatin accessibility,2014
+Homo sapiens,Lung and airway,DNA methylation,14029
+Homo sapiens,Lung and airway,Expression array,5403
+Homo sapiens,Lung and airway,Genome / exome,8713
+Homo sapiens,Lung and airway,Hi-C / 3D genome,117
+Homo sapiens,Lung and airway,Other,10097
+Homo sapiens,Lung and airway,Single-cell / nucleus RNA,49268
+Homo sapiens,Lung and airway,Small RNA,7730
+Homo sapiens,Musculoskeletal and connective,Amplicon / metagenomics,1058
+Homo sapiens,Musculoskeletal and connective,Bulk RNA-seq,68260
+Homo sapiens,Musculoskeletal and connective,ChIP / protein-DNA,5667
+Homo sapiens,Musculoskeletal and connective,Chromatin accessibility,1661
+Homo sapiens,Musculoskeletal and connective,DNA methylation,10089
+Homo sapiens,Musculoskeletal and connective,Expression array,4201
+Homo sapiens,Musculoskeletal and connective,Genome / exome,5345
+Homo sapiens,Musculoskeletal and connective,Hi-C / 3D genome,323
+Homo sapiens,Musculoskeletal and connective,Other,11302
+Homo sapiens,Musculoskeletal and connective,Single-cell / nucleus RNA,18597
+Homo sapiens,Musculoskeletal and connective,Small RNA,5012
+Homo sapiens,Nervous system,Amplicon / metagenomics,4830
+Homo sapiens,Nervous system,Bulk RNA-seq,152735
+Homo sapiens,Nervous system,ChIP / protein-DNA,17713
+Homo sapiens,Nervous system,Chromatin accessibility,13793
+Homo sapiens,Nervous system,DNA methylation,665114
+Homo sapiens,Nervous system,Expression array,13774
+Homo sapiens,Nervous system,Genome / exome,22968
+Homo sapiens,Nervous system,Hi-C / 3D genome,6434
+Homo sapiens,Nervous system,Other,25716
+Homo sapiens,Nervous system,Single-cell / nucleus RNA,118892
+Homo sapiens,Nervous system,Small RNA,11258
+Homo sapiens,Other tissue,Amplicon / metagenomics,8702
+Homo sapiens,Other tissue,Bulk RNA-seq,109100
+Homo sapiens,Other tissue,ChIP / protein-DNA,10923
+Homo sapiens,Other tissue,Chromatin accessibility,3162
+Homo sapiens,Other tissue,DNA methylation,32718
+Homo sapiens,Other tissue,Expression array,10237
+Homo sapiens,Other tissue,Genome / exome,21168
+Homo sapiens,Other tissue,Hi-C / 3D genome,735
+Homo sapiens,Other tissue,Other,15913
+Homo sapiens,Other tissue,Single-cell / nucleus RNA,57099
+Homo sapiens,Other tissue,Small RNA,13288
+Homo sapiens,Pancreas and endocrine,Amplicon / metagenomics,387
+Homo sapiens,Pancreas and endocrine,Bulk RNA-seq,24511
+Homo sapiens,Pancreas and endocrine,ChIP / protein-DNA,2264
+Homo sapiens,Pancreas and endocrine,Chromatin accessibility,1283
+Homo sapiens,Pancreas and endocrine,DNA methylation,3239
+Homo sapiens,Pancreas and endocrine,Expression array,1781
+Homo sapiens,Pancreas and endocrine,Genome / exome,4472
+Homo sapiens,Pancreas and endocrine,Hi-C / 3D genome,106
+Homo sapiens,Pancreas and endocrine,Other,2503
+Homo sapiens,Pancreas and endocrine,Single-cell / nucleus RNA,40366
+Homo sapiens,Pancreas and endocrine,Small RNA,3066
+Homo sapiens,Reproductive and breast,Amplicon / metagenomics,5735
+Homo sapiens,Reproductive and breast,Bulk RNA-seq,124235
+Homo sapiens,Reproductive and breast,ChIP / protein-DNA,8873
+Homo sapiens,Reproductive and breast,Chromatin accessibility,1488
+Homo sapiens,Reproductive and breast,DNA methylation,37424
+Homo sapiens,Reproductive and breast,Expression array,18140
+Homo sapiens,Reproductive and breast,Genome / exome,17056
+Homo sapiens,Reproductive and breast,Hi-C / 3D genome,717
+Homo sapiens,Reproductive and breast,Other,15659
+Homo sapiens,Reproductive and breast,Single-cell / nucleus RNA,58798
+Homo sapiens,Reproductive and breast,Small RNA,14126
+Homo sapiens,Skin,Amplicon / metagenomics,234
+Homo sapiens,Skin,Bulk RNA-seq,12991
+Homo sapiens,Skin,ChIP / protein-DNA,796
+Homo sapiens,Skin,Chromatin accessibility,210
+Homo sapiens,Skin,DNA methylation,2002
+Homo sapiens,Skin,Expression array,1469
+Homo sapiens,Skin,Genome / exome,1258
+Homo sapiens,Skin,Hi-C / 3D genome,8
+Homo sapiens,Skin,Other,784
+Homo sapiens,Skin,Single-cell / nucleus RNA,14667
+Homo sapiens,Skin,Small RNA,604
+Mus musculus,Blood,Amplicon / metagenomics,812
+Mus musculus,Blood,Bulk RNA-seq,40536
+Mus musculus,Blood,ChIP / protein-DNA,10345
+Mus musculus,Blood,Chromatin accessibility,4348
+Mus musculus,Blood,DNA methylation,5167
+Mus musculus,Blood,Expression array,968
+Mus musculus,Blood,Genome / exome,3961
+Mus musculus,Blood,Hi-C / 3D genome,648
+Mus musculus,Blood,Other,4326
+Mus musculus,Blood,Single-cell / nucleus RNA,29964
+Mus musculus,Blood,Small RNA,1509
+Mus musculus,Bone marrow and lymphoid organs,Amplicon / metagenomics,2942
+Mus musculus,Bone marrow and lymphoid organs,Bulk RNA-seq,115399
+Mus musculus,Bone marrow and lymphoid organs,ChIP / protein-DNA,19410
+Mus musculus,Bone marrow and lymphoid organs,Chromatin accessibility,28483
+Mus musculus,Bone marrow and lymphoid organs,DNA methylation,3802
+Mus musculus,Bone marrow and lymphoid organs,Expression array,2046
+Mus musculus,Bone marrow and lymphoid organs,Genome / exome,6264
+Mus musculus,Bone marrow and lymphoid organs,Hi-C / 3D genome,1863
+Mus musculus,Bone marrow and lymphoid organs,Other,12364
+Mus musculus,Bone marrow and lymphoid organs,Single-cell / nucleus RNA,100999
+Mus musculus,Bone marrow and lymphoid organs,Small RNA,1420
+Mus musculus,Embryo and stem cells,Amplicon / metagenomics,3153
+Mus musculus,Embryo and stem cells,Bulk RNA-seq,52369
+Mus musculus,Embryo and stem cells,ChIP / protein-DNA,20244
+Mus musculus,Embryo and stem cells,Chromatin accessibility,23097
+Mus musculus,Embryo and stem cells,DNA methylation,19213
+Mus musculus,Embryo and stem cells,Expression array,282
+Mus musculus,Embryo and stem cells,Genome / exome,3326
+Mus musculus,Embryo and stem cells,Hi-C / 3D genome,3300
+Mus musculus,Embryo and stem cells,Other,13966
+Mus musculus,Embryo and stem cells,Single-cell / nucleus RNA,49310
+Mus musculus,Embryo and stem cells,Small RNA,740
+Mus musculus,Eye,Amplicon / metagenomics,383
+Mus musculus,Eye,Bulk RNA-seq,11518
+Mus musculus,Eye,ChIP / protein-DNA,1254
+Mus musculus,Eye,Chromatin accessibility,578
+Mus musculus,Eye,DNA methylation,151
+Mus musculus,Eye,Expression array,145
+Mus musculus,Eye,Genome / exome,197
+Mus musculus,Eye,Hi-C / 3D genome,25
+Mus musculus,Eye,Other,1041
+Mus musculus,Eye,Single-cell / nucleus RNA,13253
+Mus musculus,Eye,Small RNA,250
+Mus musculus,Gastrointestinal tract,Amplicon / metagenomics,17635
+Mus musculus,Gastrointestinal tract,Bulk RNA-seq,65354
+Mus musculus,Gastrointestinal tract,ChIP / protein-DNA,3810
+Mus musculus,Gastrointestinal tract,Chromatin accessibility,2029
+Mus musculus,Gastrointestinal tract,DNA methylation,2662
+Mus musculus,Gastrointestinal tract,Expression array,593
+Mus musculus,Gastrointestinal tract,Genome / exome,3724
+Mus musculus,Gastrointestinal tract,Hi-C / 3D genome,49
+Mus musculus,Gastrointestinal tract,Other,5666
+Mus musculus,Gastrointestinal tract,Single-cell / nucleus RNA,30572
+Mus musculus,Gastrointestinal tract,Small RNA,919
+Mus musculus,Heart and vessels,Amplicon / metagenomics,778
+Mus musculus,Heart and vessels,Bulk RNA-seq,47061
+Mus musculus,Heart and vessels,ChIP / protein-DNA,6054
+Mus musculus,Heart and vessels,Chromatin accessibility,2764
+Mus musculus,Heart and vessels,DNA methylation,1317
+Mus musculus,Heart and vessels,Expression array,634
+Mus musculus,Heart and vessels,Genome / exome,4534
+Mus musculus,Heart and vessels,Hi-C / 3D genome,169
+Mus musculus,Heart and vessels,Other,2995
+Mus musculus,Heart and vessels,Single-cell / nucleus RNA,35331
+Mus musculus,Heart and vessels,Small RNA,1709
+Mus musculus,Kidney and urinary tract,Amplicon / metagenomics,216
+Mus musculus,Kidney and urinary tract,Bulk RNA-seq,27707
+Mus musculus,Kidney and urinary tract,ChIP / protein-DNA,2409
+Mus musculus,Kidney and urinary tract,Chromatin accessibility,906
+Mus musculus,Kidney and urinary tract,DNA methylation,1179
+Mus musculus,Kidney and urinary tract,Expression array,463
+Mus musculus,Kidney and urinary tract,Genome / exome,1432
+Mus musculus,Kidney and urinary tract,Hi-C / 3D genome,41
+Mus musculus,Kidney and urinary tract,Other,1349
+Mus musculus,Kidney and urinary tract,Single-cell / nucleus RNA,22182
+Mus musculus,Kidney and urinary tract,Small RNA,863
+Mus musculus,Liver and biliary,Amplicon / metagenomics,3739
+Mus musculus,Liver and biliary,Bulk RNA-seq,108913
+Mus musculus,Liver and biliary,ChIP / protein-DNA,14867
+Mus musculus,Liver and biliary,Chromatin accessibility,3482
+Mus musculus,Liver and biliary,DNA methylation,7613
+Mus musculus,Liver and biliary,Expression array,2421
+Mus musculus,Liver and biliary,Genome / exome,5546
+Mus musculus,Liver and biliary,Hi-C / 3D genome,1269
+Mus musculus,Liver and biliary,Other,5438
+Mus musculus,Liver and biliary,Single-cell / nucleus RNA,24837
+Mus musculus,Liver and biliary,Small RNA,3853
+Mus musculus,Lung and airway,Amplicon / metagenomics,1431
+Mus musculus,Lung and airway,Bulk RNA-seq,60878
+Mus musculus,Lung and airway,ChIP / protein-DNA,3459
+Mus musculus,Lung and airway,Chromatin accessibility,2615
+Mus musculus,Lung and airway,DNA methylation,1467
+Mus musculus,Lung and airway,Expression array,942
+Mus musculus,Lung and airway,Genome / exome,2007
+Mus musculus,Lung and airway,Hi-C / 3D genome,486
+Mus musculus,Lung and airway,Other,3176
+Mus musculus,Lung and airway,Single-cell / nucleus RNA,86463
+Mus musculus,Lung and airway,Small RNA,2250
+Mus musculus,Musculoskeletal and connective,Amplicon / metagenomics,1029
+Mus musculus,Musculoskeletal and connective,Bulk RNA-seq,69797
+Mus musculus,Musculoskeletal and connective,ChIP / protein-DNA,7099
+Mus musculus,Musculoskeletal and connective,Chromatin accessibility,3022
+Mus musculus,Musculoskeletal and connective,DNA methylation,2278
+Mus musculus,Musculoskeletal and connective,Expression array,690
+Mus musculus,Musculoskeletal and connective,Genome / exome,2408
+Mus musculus,Musculoskeletal and connective,Hi-C / 3D genome,382
+Mus musculus,Musculoskeletal and connective,Other,7907
+Mus musculus,Musculoskeletal and connective,Single-cell / nucleus RNA,32107
+Mus musculus,Musculoskeletal and connective,Small RNA,1520
+Mus musculus,Nervous system,Amplicon / metagenomics,3777
+Mus musculus,Nervous system,Bulk RNA-seq,265357
+Mus musculus,Nervous system,ChIP / protein-DNA,38252
+Mus musculus,Nervous system,Chromatin accessibility,18656
+Mus musculus,Nervous system,DNA methylation,429894
+Mus musculus,Nervous system,Expression array,2476
+Mus musculus,Nervous system,Genome / exome,7906
+Mus musculus,Nervous system,Hi-C / 3D genome,17234
+Mus musculus,Nervous system,Other,14919
+Mus musculus,Nervous system,Single-cell / nucleus RNA,299839
+Mus musculus,Nervous system,Small RNA,6511
+Mus musculus,Other tissue,Amplicon / metagenomics,7417
+Mus musculus,Other tissue,Bulk RNA-seq,60423
+Mus musculus,Other tissue,ChIP / protein-DNA,9040
+Mus musculus,Other tissue,Chromatin accessibility,4180
+Mus musculus,Other tissue,DNA methylation,4019
+Mus musculus,Other tissue,Expression array,3047
+Mus musculus,Other tissue,Genome / exome,3719
+Mus musculus,Other tissue,Hi-C / 3D genome,1010
+Mus musculus,Other tissue,Other,4182
+Mus musculus,Other tissue,Single-cell / nucleus RNA,43195
+Mus musculus,Other tissue,Small RNA,1958
+Mus musculus,Pancreas and endocrine,Amplicon / metagenomics,336
+Mus musculus,Pancreas and endocrine,Bulk RNA-seq,17183
+Mus musculus,Pancreas and endocrine,ChIP / protein-DNA,1832
+Mus musculus,Pancreas and endocrine,Chromatin accessibility,5097
+Mus musculus,Pancreas and endocrine,DNA methylation,3881
+Mus musculus,Pancreas and endocrine,Expression array,209
+Mus musculus,Pancreas and endocrine,Genome / exome,748
+Mus musculus,Pancreas and endocrine,Hi-C / 3D genome,28
+Mus musculus,Pancreas and endocrine,Other,552
+Mus musculus,Pancreas and endocrine,Single-cell / nucleus RNA,35554
+Mus musculus,Pancreas and endocrine,Small RNA,276
+Mus musculus,Reproductive and breast,Amplicon / metagenomics,1309
+Mus musculus,Reproductive and breast,Bulk RNA-seq,45283
+Mus musculus,Reproductive and breast,ChIP / protein-DNA,8575
+Mus musculus,Reproductive and breast,Chromatin accessibility,2407
+Mus musculus,Reproductive and breast,DNA methylation,4088
+Mus musculus,Reproductive and breast,Expression array,930
+Mus musculus,Reproductive and breast,Genome / exome,2259
+Mus musculus,Reproductive and breast,Hi-C / 3D genome,782
+Mus musculus,Reproductive and breast,Other,3220
+Mus musculus,Reproductive and breast,Single-cell / nucleus RNA,25372
+Mus musculus,Reproductive and breast,Small RNA,2411
+Mus musculus,Skin,Bulk RNA-seq,4535
+Mus musculus,Skin,ChIP / protein-DNA,528
+Mus musculus,Skin,Chromatin accessibility,143
+Mus musculus,Skin,DNA methylation,115
+Mus musculus,Skin,Expression array,73
+Mus musculus,Skin,Genome / exome,257
+Mus musculus,Skin,Other,103
+Mus musculus,Skin,Single-cell / nucleus RNA,6595
+Mus musculus,Skin,Small RNA,39

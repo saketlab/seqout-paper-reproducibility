@@ -1,0 +1,777 @@
+model,column,accepted_fields,predicted_fields,hit
+abhinand/MedEmbed-large-v0.1,Age,age,age,True
+abhinand/MedEmbed-large-v0.1,Age (years),age,age,True
+abhinand/MedEmbed-large-v0.1,age at diagnosis,age,age,True
+abhinand/MedEmbed-large-v0.1,age at_death,age,(none),False
+abhinand/MedEmbed-large-v0.1,age at_sampling,age,(none),False
+abhinand/MedEmbed-large-v0.1,age group,age,development_stage,False
+abhinand/MedEmbed-large-v0.1,age in years,age,age,True
+abhinand/MedEmbed-large-v0.1,age on_death,age,(none),False
+abhinand/MedEmbed-large-v0.1,age weeks,age,(none),False
+abhinand/MedEmbed-large-v0.1,Age_at_diagnosis,age,age,True
+abhinand/MedEmbed-large-v0.1,Age_Cat,age,age,True
+abhinand/MedEmbed-large-v0.1,age_categories,age,development_stage,False
+abhinand/MedEmbed-large-v0.1,age_day,age,age,True
+abhinand/MedEmbed-large-v0.1,age_days,age,age,True
+abhinand/MedEmbed-large-v0.1,age_range,age,development_stage,False
+abhinand/MedEmbed-large-v0.1,age_stratification,age,(none),False
+abhinand/MedEmbed-large-v0.1,age_unit,age,age,True
+abhinand/MedEmbed-large-v0.1,age_units,age,(none),False
+abhinand/MedEmbed-large-v0.1,AgeEvent,age,(none),False
+abhinand/MedEmbed-large-v0.1,Animal Sex,sex,sex,True
+abhinand/MedEmbed-large-v0.1,animal_sex,sex,sex,True
+abhinand/MedEmbed-large-v0.1,bacterial strain,cell_line; strain,strain,True
+abhinand/MedEmbed-large-v0.1,cancer type,disease,(none),False
+abhinand/MedEmbed-large-v0.1,Cell line,cell_line; cell_type; strain,cell_line,True
+abhinand/MedEmbed-large-v0.1,cell line name,cell_line; cell_type,cell_line,True
+abhinand/MedEmbed-large-v0.1,cell name,cell_line; cell_type,(none),False
+abhinand/MedEmbed-large-v0.1,cell subtype,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,Cell Type,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,cell types,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,cell_line,cell_line; strain,cell_line,True
+abhinand/MedEmbed-large-v0.1,cell_subtype,cell_line; cell_type,(none),False
+abhinand/MedEmbed-large-v0.1,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,cells,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,diabetes,disease,(none),False
+abhinand/MedEmbed-large-v0.1,Disease,disease,disease,True
+abhinand/MedEmbed-large-v0.1,disease stage,disease,development_stage,False
+abhinand/MedEmbed-large-v0.1,disease state,disease,disease,True
+abhinand/MedEmbed-large-v0.1,disease status,disease,disease,True
+abhinand/MedEmbed-large-v0.1,Disease_Simple,disease,(none),False
+abhinand/MedEmbed-large-v0.1,Diseases,disease,disease,True
+abhinand/MedEmbed-large-v0.1,Ethnicity,ethnicity,ethnicity,True
+abhinand/MedEmbed-large-v0.1,Etnics,ethnicity,(none),False
+abhinand/MedEmbed-large-v0.1,Gender,sex,sex,True
+abhinand/MedEmbed-large-v0.1,Host disease,disease,(none),False
+abhinand/MedEmbed-large-v0.1,host disease status,disease,(none),False
+abhinand/MedEmbed-large-v0.1,host phenotype,phenotype,phenotype,True
+abhinand/MedEmbed-large-v0.1,host sex,sex,(none),False
+abhinand/MedEmbed-large-v0.1,host strain,cell_line; strain,strain,True
+abhinand/MedEmbed-large-v0.1,host_age,age,(none),False
+abhinand/MedEmbed-large-v0.1,host_age_unit,age,(none),False
+abhinand/MedEmbed-large-v0.1,host_age_years,age,(none),False
+abhinand/MedEmbed-large-v0.1,host_disease,disease,(none),False
+abhinand/MedEmbed-large-v0.1,host_gender,sex,sex,True
+abhinand/MedEmbed-large-v0.1,host_sex,sex,(none),False
+abhinand/MedEmbed-large-v0.1,host_tissue,tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,host_tissue_sampled,tissue,(none),False
+abhinand/MedEmbed-large-v0.1,hostsex,sex,(none),False
+abhinand/MedEmbed-large-v0.1,infected,disease,disease,True
+abhinand/MedEmbed-large-v0.1,infected with,disease,disease,True
+abhinand/MedEmbed-large-v0.1,Infection,disease,disease,True
+abhinand/MedEmbed-large-v0.1,infection agent,disease,disease,True
+abhinand/MedEmbed-large-v0.1,infection_or_colonization,disease,(none),False
+abhinand/MedEmbed-large-v0.1,inferred cell type,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-large-v0.1,is tumor,disease,disease,True
+abhinand/MedEmbed-large-v0.1,katharoseq_strain,cell_line; strain,(none),False
+abhinand/MedEmbed-large-v0.1,mouse strain,cell_line; strain,(none),False
+abhinand/MedEmbed-large-v0.1,mouse_strain,cell_line; strain,strain,True
+abhinand/MedEmbed-large-v0.1,organ,tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,organism phenotype,phenotype,phenotype,True
+abhinand/MedEmbed-large-v0.1,pathology,disease,(none),False
+abhinand/MedEmbed-large-v0.1,pathovar,disease,(none),False
+abhinand/MedEmbed-large-v0.1,patient age at collection of tumor,age,(none),False
+abhinand/MedEmbed-large-v0.1,patient sex,sex,sex,True
+abhinand/MedEmbed-large-v0.1,patient tumor primary site,disease,tissue,False
+abhinand/MedEmbed-large-v0.1,patient tumor type,disease,(none),False
+abhinand/MedEmbed-large-v0.1,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+abhinand/MedEmbed-large-v0.1,plant_age,age,(none),False
+abhinand/MedEmbed-large-v0.1,psoriasis,disease,(none),False
+abhinand/MedEmbed-large-v0.1,psoriaticskin,disease,(none),False
+abhinand/MedEmbed-large-v0.1,race,ethnicity,(none),False
+abhinand/MedEmbed-large-v0.1,race/ethnicity,ethnicity,ethnicity,True
+abhinand/MedEmbed-large-v0.1,sample phenotype,phenotype,phenotype,True
+abhinand/MedEmbed-large-v0.1,Sex,sex,sex,True
+abhinand/MedEmbed-large-v0.1,STRAIN,cell_line; strain,strain,True
+abhinand/MedEmbed-large-v0.1,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+abhinand/MedEmbed-large-v0.1,StrainName,cell_line; strain,strain,True
+abhinand/MedEmbed-large-v0.1,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+abhinand/MedEmbed-large-v0.1,study disease,disease,disease,True
+abhinand/MedEmbed-large-v0.1,*tissue,tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,tissue disease state,disease,disease,True
+abhinand/MedEmbed-large-v0.1,tissue source,tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,tissue type,tissue,sample_type,False
+abhinand/MedEmbed-large-v0.1,tissue_description,tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,tissue_type,tissue,sample_type,False
+abhinand/MedEmbed-large-v0.1,tumor,disease,disease,True
+abhinand/MedEmbed-large-v0.1,tumor site,disease; tissue,tissue,True
+abhinand/MedEmbed-large-v0.1,tumor type,disease,disease,True
+abhinand/MedEmbed-base-v0.1,Age,age,age,True
+abhinand/MedEmbed-base-v0.1,Age (years),age,age,True
+abhinand/MedEmbed-base-v0.1,age at diagnosis,age,(none),False
+abhinand/MedEmbed-base-v0.1,age at_death,age,(none),False
+abhinand/MedEmbed-base-v0.1,age at_sampling,age,(none),False
+abhinand/MedEmbed-base-v0.1,age group,age,development_stage,False
+abhinand/MedEmbed-base-v0.1,age in years,age,age,True
+abhinand/MedEmbed-base-v0.1,age on_death,age,(none),False
+abhinand/MedEmbed-base-v0.1,age weeks,age,(none),False
+abhinand/MedEmbed-base-v0.1,Age_at_diagnosis,age,(none),False
+abhinand/MedEmbed-base-v0.1,Age_Cat,age,(none),False
+abhinand/MedEmbed-base-v0.1,age_categories,age,development_stage,False
+abhinand/MedEmbed-base-v0.1,age_day,age,age,True
+abhinand/MedEmbed-base-v0.1,age_days,age,(none),False
+abhinand/MedEmbed-base-v0.1,age_range,age,development_stage,False
+abhinand/MedEmbed-base-v0.1,age_stratification,age,(none),False
+abhinand/MedEmbed-base-v0.1,age_unit,age,age,True
+abhinand/MedEmbed-base-v0.1,age_units,age,(none),False
+abhinand/MedEmbed-base-v0.1,AgeEvent,age,(none),False
+abhinand/MedEmbed-base-v0.1,Animal Sex,sex,sex,True
+abhinand/MedEmbed-base-v0.1,animal_sex,sex,sex,True
+abhinand/MedEmbed-base-v0.1,bacterial strain,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,cancer type,disease,(none),False
+abhinand/MedEmbed-base-v0.1,Cell line,cell_line; cell_type; strain,cell_line,True
+abhinand/MedEmbed-base-v0.1,cell line name,cell_line; cell_type,cell_line,True
+abhinand/MedEmbed-base-v0.1,cell name,cell_line; cell_type,(none),False
+abhinand/MedEmbed-base-v0.1,cell subtype,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,Cell Type,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,cell types,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,cell_line,cell_line; strain,cell_line,True
+abhinand/MedEmbed-base-v0.1,cell_subtype,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,cells,cell_line; cell_type,cell_line,True
+abhinand/MedEmbed-base-v0.1,diabetes,disease,(none),False
+abhinand/MedEmbed-base-v0.1,Disease,disease,disease,True
+abhinand/MedEmbed-base-v0.1,disease stage,disease,(none),False
+abhinand/MedEmbed-base-v0.1,disease state,disease,disease,True
+abhinand/MedEmbed-base-v0.1,disease status,disease,disease,True
+abhinand/MedEmbed-base-v0.1,Disease_Simple,disease,(none),False
+abhinand/MedEmbed-base-v0.1,Diseases,disease,disease,True
+abhinand/MedEmbed-base-v0.1,Ethnicity,ethnicity,ethnicity,True
+abhinand/MedEmbed-base-v0.1,Etnics,ethnicity,(none),False
+abhinand/MedEmbed-base-v0.1,Gender,sex,sex,True
+abhinand/MedEmbed-base-v0.1,Host disease,disease,(none),False
+abhinand/MedEmbed-base-v0.1,host disease status,disease,(none),False
+abhinand/MedEmbed-base-v0.1,host phenotype,phenotype,phenotype,True
+abhinand/MedEmbed-base-v0.1,host sex,sex,sex,True
+abhinand/MedEmbed-base-v0.1,host strain,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,host_age,age,(none),False
+abhinand/MedEmbed-base-v0.1,host_age_unit,age,(none),False
+abhinand/MedEmbed-base-v0.1,host_age_years,age,(none),False
+abhinand/MedEmbed-base-v0.1,host_disease,disease,(none),False
+abhinand/MedEmbed-base-v0.1,host_gender,sex,(none),False
+abhinand/MedEmbed-base-v0.1,host_sex,sex,(none),False
+abhinand/MedEmbed-base-v0.1,host_tissue,tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,host_tissue_sampled,tissue,(none),False
+abhinand/MedEmbed-base-v0.1,hostsex,sex,(none),False
+abhinand/MedEmbed-base-v0.1,infected,disease,disease,True
+abhinand/MedEmbed-base-v0.1,infected with,disease,disease,True
+abhinand/MedEmbed-base-v0.1,Infection,disease,disease,True
+abhinand/MedEmbed-base-v0.1,infection agent,disease,disease,True
+abhinand/MedEmbed-base-v0.1,infection_or_colonization,disease,(none),False
+abhinand/MedEmbed-base-v0.1,inferred cell type,cell_line; cell_type,cell_type,True
+abhinand/MedEmbed-base-v0.1,is tumor,disease,disease,True
+abhinand/MedEmbed-base-v0.1,katharoseq_strain,cell_line; strain,(none),False
+abhinand/MedEmbed-base-v0.1,mouse strain,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,mouse_strain,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,organ,tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,organism phenotype,phenotype,phenotype,True
+abhinand/MedEmbed-base-v0.1,pathology,disease,(none),False
+abhinand/MedEmbed-base-v0.1,pathovar,disease,(none),False
+abhinand/MedEmbed-base-v0.1,patient age at collection of tumor,age,(none),False
+abhinand/MedEmbed-base-v0.1,patient sex,sex,sex,True
+abhinand/MedEmbed-base-v0.1,patient tumor primary site,disease,tissue,False
+abhinand/MedEmbed-base-v0.1,patient tumor type,disease,(none),False
+abhinand/MedEmbed-base-v0.1,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+abhinand/MedEmbed-base-v0.1,plant_age,age,(none),False
+abhinand/MedEmbed-base-v0.1,psoriasis,disease,(none),False
+abhinand/MedEmbed-base-v0.1,psoriaticskin,disease,(none),False
+abhinand/MedEmbed-base-v0.1,race,ethnicity,(none),False
+abhinand/MedEmbed-base-v0.1,race/ethnicity,ethnicity,ethnicity,True
+abhinand/MedEmbed-base-v0.1,sample phenotype,phenotype,sample_type,False
+abhinand/MedEmbed-base-v0.1,Sex,sex,sex,True
+abhinand/MedEmbed-base-v0.1,STRAIN,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,StrainName,cell_line; strain,strain,True
+abhinand/MedEmbed-base-v0.1,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+abhinand/MedEmbed-base-v0.1,study disease,disease,disease,True
+abhinand/MedEmbed-base-v0.1,*tissue,tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,tissue disease state,disease,disease,True
+abhinand/MedEmbed-base-v0.1,tissue source,tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,tissue type,tissue,sample_type,False
+abhinand/MedEmbed-base-v0.1,tissue_description,tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,tissue_type,tissue,sample_type,False
+abhinand/MedEmbed-base-v0.1,tumor,disease,disease,True
+abhinand/MedEmbed-base-v0.1,tumor site,disease; tissue,tissue,True
+abhinand/MedEmbed-base-v0.1,tumor type,disease,(none),False
+FremyCompany/BioLORD-2023,Age,age,age,True
+FremyCompany/BioLORD-2023,Age (years),age,age,True
+FremyCompany/BioLORD-2023,age at diagnosis,age,(none),False
+FremyCompany/BioLORD-2023,age at_death,age,(none),False
+FremyCompany/BioLORD-2023,age at_sampling,age,(none),False
+FremyCompany/BioLORD-2023,age group,age,development_stage,False
+FremyCompany/BioLORD-2023,age in years,age,age,True
+FremyCompany/BioLORD-2023,age on_death,age,(none),False
+FremyCompany/BioLORD-2023,age weeks,age,(none),False
+FremyCompany/BioLORD-2023,Age_at_diagnosis,age,(none),False
+FremyCompany/BioLORD-2023,Age_Cat,age,(none),False
+FremyCompany/BioLORD-2023,age_categories,age,(none),False
+FremyCompany/BioLORD-2023,age_day,age,(none),False
+FremyCompany/BioLORD-2023,age_days,age,(none),False
+FremyCompany/BioLORD-2023,age_range,age,(none),False
+FremyCompany/BioLORD-2023,age_stratification,age,(none),False
+FremyCompany/BioLORD-2023,age_unit,age,(none),False
+FremyCompany/BioLORD-2023,age_units,age,(none),False
+FremyCompany/BioLORD-2023,AgeEvent,age,(none),False
+FremyCompany/BioLORD-2023,Animal Sex,sex,(none),False
+FremyCompany/BioLORD-2023,animal_sex,sex,(none),False
+FremyCompany/BioLORD-2023,bacterial strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,cancer type,disease,disease,True
+FremyCompany/BioLORD-2023,Cell line,cell_line; cell_type; strain,cell_line,True
+FremyCompany/BioLORD-2023,cell line name,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023,cell name,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023,cell subtype,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023,Cell Type,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023,cell types,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023,cell_line,cell_line; strain,cell_line,True
+FremyCompany/BioLORD-2023,cell_subtype,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023,cells,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023,diabetes,disease,(none),False
+FremyCompany/BioLORD-2023,Disease,disease,disease,True
+FremyCompany/BioLORD-2023,disease stage,disease,(none),False
+FremyCompany/BioLORD-2023,disease state,disease,disease,True
+FremyCompany/BioLORD-2023,disease status,disease,(none),False
+FremyCompany/BioLORD-2023,Disease_Simple,disease,(none),False
+FremyCompany/BioLORD-2023,Diseases,disease,disease,True
+FremyCompany/BioLORD-2023,Ethnicity,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023,Etnics,ethnicity,(none),False
+FremyCompany/BioLORD-2023,Gender,sex,sex,True
+FremyCompany/BioLORD-2023,Host disease,disease,(none),False
+FremyCompany/BioLORD-2023,host disease status,disease,(none),False
+FremyCompany/BioLORD-2023,host phenotype,phenotype,(none),False
+FremyCompany/BioLORD-2023,host sex,sex,(none),False
+FremyCompany/BioLORD-2023,host strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,host_age,age,(none),False
+FremyCompany/BioLORD-2023,host_age_unit,age,(none),False
+FremyCompany/BioLORD-2023,host_age_years,age,(none),False
+FremyCompany/BioLORD-2023,host_disease,disease,(none),False
+FremyCompany/BioLORD-2023,host_gender,sex,(none),False
+FremyCompany/BioLORD-2023,host_sex,sex,(none),False
+FremyCompany/BioLORD-2023,host_tissue,tissue,(none),False
+FremyCompany/BioLORD-2023,host_tissue_sampled,tissue,(none),False
+FremyCompany/BioLORD-2023,hostsex,sex,(none),False
+FremyCompany/BioLORD-2023,infected,disease,disease,True
+FremyCompany/BioLORD-2023,infected with,disease,disease,True
+FremyCompany/BioLORD-2023,Infection,disease,disease,True
+FremyCompany/BioLORD-2023,infection agent,disease,(none),False
+FremyCompany/BioLORD-2023,infection_or_colonization,disease,disease,True
+FremyCompany/BioLORD-2023,inferred cell type,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023,is tumor,disease,disease,True
+FremyCompany/BioLORD-2023,katharoseq_strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,mouse strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,mouse_strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,organ,tissue,tissue,True
+FremyCompany/BioLORD-2023,organism phenotype,phenotype,(none),False
+FremyCompany/BioLORD-2023,pathology,disease,(none),False
+FremyCompany/BioLORD-2023,pathovar,disease,(none),False
+FremyCompany/BioLORD-2023,patient age at collection of tumor,age,(none),False
+FremyCompany/BioLORD-2023,patient sex,sex,(none),False
+FremyCompany/BioLORD-2023,patient tumor primary site,disease,tissue,False
+FremyCompany/BioLORD-2023,patient tumor type,disease,disease,True
+FremyCompany/BioLORD-2023,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+FremyCompany/BioLORD-2023,plant_age,age,(none),False
+FremyCompany/BioLORD-2023,psoriasis,disease,(none),False
+FremyCompany/BioLORD-2023,psoriaticskin,disease,(none),False
+FremyCompany/BioLORD-2023,race,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023,race/ethnicity,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023,sample phenotype,phenotype,phenotype,True
+FremyCompany/BioLORD-2023,Sex,sex,sex,True
+FremyCompany/BioLORD-2023,STRAIN,cell_line; strain,strain,True
+FremyCompany/BioLORD-2023,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,StrainName,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023,study disease,disease,disease,True
+FremyCompany/BioLORD-2023,*tissue,tissue,tissue,True
+FremyCompany/BioLORD-2023,tissue disease state,disease,(none),False
+FremyCompany/BioLORD-2023,tissue source,tissue,tissue,True
+FremyCompany/BioLORD-2023,tissue type,tissue,sample_type,False
+FremyCompany/BioLORD-2023,tissue_description,tissue,(none),False
+FremyCompany/BioLORD-2023,tissue_type,tissue,sample_type,False
+FremyCompany/BioLORD-2023,tumor,disease,disease,True
+FremyCompany/BioLORD-2023,tumor site,disease; tissue,tissue,True
+FremyCompany/BioLORD-2023,tumor type,disease,disease,True
+FremyCompany/BioLORD-2023-C,Age,age,age,True
+FremyCompany/BioLORD-2023-C,Age (years),age,(none),False
+FremyCompany/BioLORD-2023-C,age at diagnosis,age,(none),False
+FremyCompany/BioLORD-2023-C,age at_death,age,(none),False
+FremyCompany/BioLORD-2023-C,age at_sampling,age,(none),False
+FremyCompany/BioLORD-2023-C,age group,age,development_stage,False
+FremyCompany/BioLORD-2023-C,age in years,age,age,True
+FremyCompany/BioLORD-2023-C,age on_death,age,(none),False
+FremyCompany/BioLORD-2023-C,age weeks,age,(none),False
+FremyCompany/BioLORD-2023-C,Age_at_diagnosis,age,(none),False
+FremyCompany/BioLORD-2023-C,Age_Cat,age,(none),False
+FremyCompany/BioLORD-2023-C,age_categories,age,(none),False
+FremyCompany/BioLORD-2023-C,age_day,age,(none),False
+FremyCompany/BioLORD-2023-C,age_days,age,(none),False
+FremyCompany/BioLORD-2023-C,age_range,age,(none),False
+FremyCompany/BioLORD-2023-C,age_stratification,age,(none),False
+FremyCompany/BioLORD-2023-C,age_unit,age,(none),False
+FremyCompany/BioLORD-2023-C,age_units,age,(none),False
+FremyCompany/BioLORD-2023-C,AgeEvent,age,(none),False
+FremyCompany/BioLORD-2023-C,Animal Sex,sex,sex,True
+FremyCompany/BioLORD-2023-C,animal_sex,sex,(none),False
+FremyCompany/BioLORD-2023-C,bacterial strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,cancer type,disease,(none),False
+FremyCompany/BioLORD-2023-C,Cell line,cell_line; cell_type; strain,cell_line,True
+FremyCompany/BioLORD-2023-C,cell line name,cell_line; cell_type,cell_line,True
+FremyCompany/BioLORD-2023-C,cell name,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023-C,cell subtype,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023-C,Cell Type,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023-C,cell types,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023-C,cell_line,cell_line; strain,cell_line,True
+FremyCompany/BioLORD-2023-C,cell_subtype,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023-C,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023-C,cells,cell_line; cell_type,cell_type,True
+FremyCompany/BioLORD-2023-C,diabetes,disease,(none),False
+FremyCompany/BioLORD-2023-C,Disease,disease,disease,True
+FremyCompany/BioLORD-2023-C,disease stage,disease,(none),False
+FremyCompany/BioLORD-2023-C,disease state,disease,disease,True
+FremyCompany/BioLORD-2023-C,disease status,disease,disease,True
+FremyCompany/BioLORD-2023-C,Disease_Simple,disease,(none),False
+FremyCompany/BioLORD-2023-C,Diseases,disease,disease,True
+FremyCompany/BioLORD-2023-C,Ethnicity,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023-C,Etnics,ethnicity,(none),False
+FremyCompany/BioLORD-2023-C,Gender,sex,sex,True
+FremyCompany/BioLORD-2023-C,Host disease,disease,(none),False
+FremyCompany/BioLORD-2023-C,host disease status,disease,(none),False
+FremyCompany/BioLORD-2023-C,host phenotype,phenotype,(none),False
+FremyCompany/BioLORD-2023-C,host sex,sex,(none),False
+FremyCompany/BioLORD-2023-C,host strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,host_age,age,(none),False
+FremyCompany/BioLORD-2023-C,host_age_unit,age,(none),False
+FremyCompany/BioLORD-2023-C,host_age_years,age,(none),False
+FremyCompany/BioLORD-2023-C,host_disease,disease,(none),False
+FremyCompany/BioLORD-2023-C,host_gender,sex,(none),False
+FremyCompany/BioLORD-2023-C,host_sex,sex,(none),False
+FremyCompany/BioLORD-2023-C,host_tissue,tissue,(none),False
+FremyCompany/BioLORD-2023-C,host_tissue_sampled,tissue,(none),False
+FremyCompany/BioLORD-2023-C,hostsex,sex,(none),False
+FremyCompany/BioLORD-2023-C,infected,disease,disease,True
+FremyCompany/BioLORD-2023-C,infected with,disease,disease,True
+FremyCompany/BioLORD-2023-C,Infection,disease,disease,True
+FremyCompany/BioLORD-2023-C,infection agent,disease,(none),False
+FremyCompany/BioLORD-2023-C,infection_or_colonization,disease,(none),False
+FremyCompany/BioLORD-2023-C,inferred cell type,cell_line; cell_type,(none),False
+FremyCompany/BioLORD-2023-C,is tumor,disease,(none),False
+FremyCompany/BioLORD-2023-C,katharoseq_strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,mouse strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,mouse_strain,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,organ,tissue,tissue,True
+FremyCompany/BioLORD-2023-C,organism phenotype,phenotype,phenotype,True
+FremyCompany/BioLORD-2023-C,pathology,disease,(none),False
+FremyCompany/BioLORD-2023-C,pathovar,disease,(none),False
+FremyCompany/BioLORD-2023-C,patient age at collection of tumor,age,(none),False
+FremyCompany/BioLORD-2023-C,patient sex,sex,sex,True
+FremyCompany/BioLORD-2023-C,patient tumor primary site,disease,tissue,False
+FremyCompany/BioLORD-2023-C,patient tumor type,disease,(none),False
+FremyCompany/BioLORD-2023-C,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+FremyCompany/BioLORD-2023-C,plant_age,age,(none),False
+FremyCompany/BioLORD-2023-C,psoriasis,disease,(none),False
+FremyCompany/BioLORD-2023-C,psoriaticskin,disease,(none),False
+FremyCompany/BioLORD-2023-C,race,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023-C,race/ethnicity,ethnicity,ethnicity,True
+FremyCompany/BioLORD-2023-C,sample phenotype,phenotype,phenotype,True
+FremyCompany/BioLORD-2023-C,Sex,sex,sex,True
+FremyCompany/BioLORD-2023-C,STRAIN,cell_line; strain,strain,True
+FremyCompany/BioLORD-2023-C,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,StrainName,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+FremyCompany/BioLORD-2023-C,study disease,disease,disease,True
+FremyCompany/BioLORD-2023-C,*tissue,tissue,tissue,True
+FremyCompany/BioLORD-2023-C,tissue disease state,disease,(none),False
+FremyCompany/BioLORD-2023-C,tissue source,tissue,(none),False
+FremyCompany/BioLORD-2023-C,tissue type,tissue,sample_type,False
+FremyCompany/BioLORD-2023-C,tissue_description,tissue,(none),False
+FremyCompany/BioLORD-2023-C,tissue_type,tissue,sample_type,False
+FremyCompany/BioLORD-2023-C,tumor,disease,disease,True
+FremyCompany/BioLORD-2023-C,tumor site,disease; tissue,tissue,True
+FremyCompany/BioLORD-2023-C,tumor type,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Age,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Age (years),age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age at diagnosis,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age at_death,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age at_sampling,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age group,age,development_stage,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age in years,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age on_death,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age weeks,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Age_at_diagnosis,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Age_Cat,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_categories,age,development_stage,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_day,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_days,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_range,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_stratification,age,development_stage,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_unit,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,age_units,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,AgeEvent,age,age,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Animal Sex,sex,sex,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,animal_sex,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,bacterial strain,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cancer type,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Cell line,cell_line; cell_type; strain,cell_line,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell line name,cell_line; cell_type,cell_line,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell name,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell subtype,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Cell Type,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell types,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell_line,cell_line; strain,cell_line,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cell_subtype,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cells,cell_line; cell_type,cell_line,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,diabetes,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Disease,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,disease stage,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,disease state,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,disease status,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Disease_Simple,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Diseases,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Ethnicity,ethnicity,ethnicity,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Etnics,ethnicity,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Gender,sex,sex,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Host disease,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host disease status,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host phenotype,phenotype,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host sex,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host strain,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_age,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_age_unit,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_age_years,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_disease,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_gender,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_sex,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_tissue,tissue,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,host_tissue_sampled,tissue,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,hostsex,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,infected,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,infected with,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Infection,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,infection agent,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,infection_or_colonization,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,inferred cell type,cell_line; cell_type,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,is tumor,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,katharoseq_strain,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,mouse strain,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,mouse_strain,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,organ,tissue,tissue,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,organism phenotype,phenotype,phenotype,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,pathology,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,pathovar,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,patient age at collection of tumor,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,patient sex,sex,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,patient tumor primary site,disease,tissue,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,patient tumor type,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,plant_age,age,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,psoriasis,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,psoriaticskin,disease,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,race,ethnicity,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,race/ethnicity,ethnicity,ethnicity,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,sample phenotype,phenotype,sample_type,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Sex,sex,sex,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,STRAIN,cell_line; strain,strain,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,StrainName,cell_line; strain,strain,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,study disease,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,*tissue,tissue,tissue,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tissue disease state,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tissue source,tissue,(none),False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tissue type,tissue,sample_type,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tissue_description,tissue,tissue,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tissue_type,tissue,sample_type,False
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tumor,disease,disease,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tumor site,disease; tissue,tissue,True
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,tumor type,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Age,age,age,True
+NeuML/pubmedbert-base-embeddings,Age (years),age,(none),False
+NeuML/pubmedbert-base-embeddings,age at diagnosis,age,(none),False
+NeuML/pubmedbert-base-embeddings,age at_death,age,(none),False
+NeuML/pubmedbert-base-embeddings,age at_sampling,age,(none),False
+NeuML/pubmedbert-base-embeddings,age group,age,development_stage,False
+NeuML/pubmedbert-base-embeddings,age in years,age,(none),False
+NeuML/pubmedbert-base-embeddings,age on_death,age,(none),False
+NeuML/pubmedbert-base-embeddings,age weeks,age,(none),False
+NeuML/pubmedbert-base-embeddings,Age_at_diagnosis,age,(none),False
+NeuML/pubmedbert-base-embeddings,Age_Cat,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_categories,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_day,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_days,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_range,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_stratification,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_unit,age,(none),False
+NeuML/pubmedbert-base-embeddings,age_units,age,(none),False
+NeuML/pubmedbert-base-embeddings,AgeEvent,age,(none),False
+NeuML/pubmedbert-base-embeddings,Animal Sex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,animal_sex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,bacterial strain,cell_line; strain,strain,True
+NeuML/pubmedbert-base-embeddings,cancer type,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Cell line,cell_line; cell_type; strain,cell_line,True
+NeuML/pubmedbert-base-embeddings,cell line name,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,cell name,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,cell subtype,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,Cell Type,cell_line; cell_type,cell_type,True
+NeuML/pubmedbert-base-embeddings,cell types,cell_line; cell_type,cell_type,True
+NeuML/pubmedbert-base-embeddings,cell_line,cell_line; strain,cell_line,True
+NeuML/pubmedbert-base-embeddings,cell_subtype,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+NeuML/pubmedbert-base-embeddings,cells,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,diabetes,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Disease,disease,disease,True
+NeuML/pubmedbert-base-embeddings,disease stage,disease,(none),False
+NeuML/pubmedbert-base-embeddings,disease state,disease,disease,True
+NeuML/pubmedbert-base-embeddings,disease status,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Disease_Simple,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Diseases,disease,disease,True
+NeuML/pubmedbert-base-embeddings,Ethnicity,ethnicity,ethnicity,True
+NeuML/pubmedbert-base-embeddings,Etnics,ethnicity,(none),False
+NeuML/pubmedbert-base-embeddings,Gender,sex,sex,True
+NeuML/pubmedbert-base-embeddings,Host disease,disease,(none),False
+NeuML/pubmedbert-base-embeddings,host disease status,disease,(none),False
+NeuML/pubmedbert-base-embeddings,host phenotype,phenotype,(none),False
+NeuML/pubmedbert-base-embeddings,host sex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,host strain,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,host_age,age,(none),False
+NeuML/pubmedbert-base-embeddings,host_age_unit,age,(none),False
+NeuML/pubmedbert-base-embeddings,host_age_years,age,(none),False
+NeuML/pubmedbert-base-embeddings,host_disease,disease,(none),False
+NeuML/pubmedbert-base-embeddings,host_gender,sex,(none),False
+NeuML/pubmedbert-base-embeddings,host_sex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,host_tissue,tissue,(none),False
+NeuML/pubmedbert-base-embeddings,host_tissue_sampled,tissue,(none),False
+NeuML/pubmedbert-base-embeddings,hostsex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,infected,disease,(none),False
+NeuML/pubmedbert-base-embeddings,infected with,disease,(none),False
+NeuML/pubmedbert-base-embeddings,Infection,disease,disease,True
+NeuML/pubmedbert-base-embeddings,infection agent,disease,(none),False
+NeuML/pubmedbert-base-embeddings,infection_or_colonization,disease,(none),False
+NeuML/pubmedbert-base-embeddings,inferred cell type,cell_line; cell_type,(none),False
+NeuML/pubmedbert-base-embeddings,is tumor,disease,disease,True
+NeuML/pubmedbert-base-embeddings,katharoseq_strain,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,mouse strain,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,mouse_strain,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,organ,tissue,tissue,True
+NeuML/pubmedbert-base-embeddings,organism phenotype,phenotype,(none),False
+NeuML/pubmedbert-base-embeddings,pathology,disease,(none),False
+NeuML/pubmedbert-base-embeddings,pathovar,disease,(none),False
+NeuML/pubmedbert-base-embeddings,patient age at collection of tumor,age,(none),False
+NeuML/pubmedbert-base-embeddings,patient sex,sex,(none),False
+NeuML/pubmedbert-base-embeddings,patient tumor primary site,disease,tissue,False
+NeuML/pubmedbert-base-embeddings,patient tumor type,disease,(none),False
+NeuML/pubmedbert-base-embeddings,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+NeuML/pubmedbert-base-embeddings,plant_age,age,(none),False
+NeuML/pubmedbert-base-embeddings,psoriasis,disease,(none),False
+NeuML/pubmedbert-base-embeddings,psoriaticskin,disease,(none),False
+NeuML/pubmedbert-base-embeddings,race,ethnicity,(none),False
+NeuML/pubmedbert-base-embeddings,race/ethnicity,ethnicity,(none),False
+NeuML/pubmedbert-base-embeddings,sample phenotype,phenotype,(none),False
+NeuML/pubmedbert-base-embeddings,Sex,sex,sex,True
+NeuML/pubmedbert-base-embeddings,STRAIN,cell_line; strain,strain,True
+NeuML/pubmedbert-base-embeddings,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,StrainName,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+NeuML/pubmedbert-base-embeddings,study disease,disease,disease,True
+NeuML/pubmedbert-base-embeddings,*tissue,tissue,tissue,True
+NeuML/pubmedbert-base-embeddings,tissue disease state,disease,disease,True
+NeuML/pubmedbert-base-embeddings,tissue source,tissue,(none),False
+NeuML/pubmedbert-base-embeddings,tissue type,tissue,sample_type,False
+NeuML/pubmedbert-base-embeddings,tissue_description,tissue,(none),False
+NeuML/pubmedbert-base-embeddings,tissue_type,tissue,sample_type,False
+NeuML/pubmedbert-base-embeddings,tumor,disease,disease,True
+NeuML/pubmedbert-base-embeddings,tumor site,disease; tissue,tissue,True
+NeuML/pubmedbert-base-embeddings,tumor type,disease,(none),False
+BAAI/bge-large-en-v1.5,Age,age,age,True
+BAAI/bge-large-en-v1.5,Age (years),age,age,True
+BAAI/bge-large-en-v1.5,age at diagnosis,age,age,True
+BAAI/bge-large-en-v1.5,age at_death,age,(none),False
+BAAI/bge-large-en-v1.5,age at_sampling,age,(none),False
+BAAI/bge-large-en-v1.5,age group,age,development_stage,False
+BAAI/bge-large-en-v1.5,age in years,age,age,True
+BAAI/bge-large-en-v1.5,age on_death,age,(none),False
+BAAI/bge-large-en-v1.5,age weeks,age,(none),False
+BAAI/bge-large-en-v1.5,Age_at_diagnosis,age,age,True
+BAAI/bge-large-en-v1.5,Age_Cat,age,age,True
+BAAI/bge-large-en-v1.5,age_categories,age,development_stage,False
+BAAI/bge-large-en-v1.5,age_day,age,age,True
+BAAI/bge-large-en-v1.5,age_days,age,age,True
+BAAI/bge-large-en-v1.5,age_range,age,development_stage,False
+BAAI/bge-large-en-v1.5,age_stratification,age,(none),False
+BAAI/bge-large-en-v1.5,age_unit,age,(none),False
+BAAI/bge-large-en-v1.5,age_units,age,(none),False
+BAAI/bge-large-en-v1.5,AgeEvent,age,(none),False
+BAAI/bge-large-en-v1.5,Animal Sex,sex,(none),False
+BAAI/bge-large-en-v1.5,animal_sex,sex,(none),False
+BAAI/bge-large-en-v1.5,bacterial strain,cell_line; strain,strain,True
+BAAI/bge-large-en-v1.5,cancer type,disease,disease,True
+BAAI/bge-large-en-v1.5,Cell line,cell_line; cell_type; strain,cell_line,True
+BAAI/bge-large-en-v1.5,cell line name,cell_line; cell_type,cell_line,True
+BAAI/bge-large-en-v1.5,cell name,cell_line; cell_type,(none),False
+BAAI/bge-large-en-v1.5,cell subtype,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,Cell Type,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,cell types,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,cell_line,cell_line; strain,cell_line,True
+BAAI/bge-large-en-v1.5,cell_subtype,cell_line; cell_type,(none),False
+BAAI/bge-large-en-v1.5,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,cells,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,diabetes,disease,(none),False
+BAAI/bge-large-en-v1.5,Disease,disease,disease,True
+BAAI/bge-large-en-v1.5,disease stage,disease,(none),False
+BAAI/bge-large-en-v1.5,disease state,disease,disease,True
+BAAI/bge-large-en-v1.5,disease status,disease,disease,True
+BAAI/bge-large-en-v1.5,Disease_Simple,disease,(none),False
+BAAI/bge-large-en-v1.5,Diseases,disease,disease,True
+BAAI/bge-large-en-v1.5,Ethnicity,ethnicity,ethnicity,True
+BAAI/bge-large-en-v1.5,Etnics,ethnicity,(none),False
+BAAI/bge-large-en-v1.5,Gender,sex,sex,True
+BAAI/bge-large-en-v1.5,Host disease,disease,(none),False
+BAAI/bge-large-en-v1.5,host disease status,disease,(none),False
+BAAI/bge-large-en-v1.5,host phenotype,phenotype,phenotype,True
+BAAI/bge-large-en-v1.5,host sex,sex,(none),False
+BAAI/bge-large-en-v1.5,host strain,cell_line; strain,strain,True
+BAAI/bge-large-en-v1.5,host_age,age,(none),False
+BAAI/bge-large-en-v1.5,host_age_unit,age,(none),False
+BAAI/bge-large-en-v1.5,host_age_years,age,(none),False
+BAAI/bge-large-en-v1.5,host_disease,disease,(none),False
+BAAI/bge-large-en-v1.5,host_gender,sex,(none),False
+BAAI/bge-large-en-v1.5,host_sex,sex,(none),False
+BAAI/bge-large-en-v1.5,host_tissue,tissue,tissue,True
+BAAI/bge-large-en-v1.5,host_tissue_sampled,tissue,(none),False
+BAAI/bge-large-en-v1.5,hostsex,sex,(none),False
+BAAI/bge-large-en-v1.5,infected,disease,disease,True
+BAAI/bge-large-en-v1.5,infected with,disease,disease,True
+BAAI/bge-large-en-v1.5,Infection,disease,disease,True
+BAAI/bge-large-en-v1.5,infection agent,disease,disease,True
+BAAI/bge-large-en-v1.5,infection_or_colonization,disease,(none),False
+BAAI/bge-large-en-v1.5,inferred cell type,cell_line; cell_type,cell_type,True
+BAAI/bge-large-en-v1.5,is tumor,disease,disease,True
+BAAI/bge-large-en-v1.5,katharoseq_strain,cell_line; strain,(none),False
+BAAI/bge-large-en-v1.5,mouse strain,cell_line; strain,(none),False
+BAAI/bge-large-en-v1.5,mouse_strain,cell_line; strain,(none),False
+BAAI/bge-large-en-v1.5,organ,tissue,tissue,True
+BAAI/bge-large-en-v1.5,organism phenotype,phenotype,phenotype,True
+BAAI/bge-large-en-v1.5,pathology,disease,(none),False
+BAAI/bge-large-en-v1.5,pathovar,disease,(none),False
+BAAI/bge-large-en-v1.5,patient age at collection of tumor,age,(none),False
+BAAI/bge-large-en-v1.5,patient sex,sex,(none),False
+BAAI/bge-large-en-v1.5,patient tumor primary site,disease,tissue,False
+BAAI/bge-large-en-v1.5,patient tumor type,disease,(none),False
+BAAI/bge-large-en-v1.5,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+BAAI/bge-large-en-v1.5,plant_age,age,(none),False
+BAAI/bge-large-en-v1.5,psoriasis,disease,(none),False
+BAAI/bge-large-en-v1.5,psoriaticskin,disease,(none),False
+BAAI/bge-large-en-v1.5,race,ethnicity,(none),False
+BAAI/bge-large-en-v1.5,race/ethnicity,ethnicity,ethnicity,True
+BAAI/bge-large-en-v1.5,sample phenotype,phenotype,sample_type,False
+BAAI/bge-large-en-v1.5,Sex,sex,sex,True
+BAAI/bge-large-en-v1.5,STRAIN,cell_line; strain,strain,True
+BAAI/bge-large-en-v1.5,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+BAAI/bge-large-en-v1.5,StrainName,cell_line; strain,strain,True
+BAAI/bge-large-en-v1.5,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+BAAI/bge-large-en-v1.5,study disease,disease,disease,True
+BAAI/bge-large-en-v1.5,*tissue,tissue,tissue,True
+BAAI/bge-large-en-v1.5,tissue disease state,disease,disease,True
+BAAI/bge-large-en-v1.5,tissue source,tissue,tissue,True
+BAAI/bge-large-en-v1.5,tissue type,tissue,sample_type,False
+BAAI/bge-large-en-v1.5,tissue_description,tissue,tissue,True
+BAAI/bge-large-en-v1.5,tissue_type,tissue,sample_type,False
+BAAI/bge-large-en-v1.5,tumor,disease,disease,True
+BAAI/bge-large-en-v1.5,tumor site,disease; tissue,tissue,True
+BAAI/bge-large-en-v1.5,tumor type,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,Age,age,age,True
+sentence-transformers/all-MiniLM-L12-v2,Age (years),age,age,True
+sentence-transformers/all-MiniLM-L12-v2,age at diagnosis,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age at_death,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age at_sampling,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age group,age,development_stage,False
+sentence-transformers/all-MiniLM-L12-v2,age in years,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age on_death,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age weeks,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Age_at_diagnosis,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Age_Cat,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_categories,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_day,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_days,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_range,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_stratification,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_unit,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,age_units,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,AgeEvent,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Animal Sex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,animal_sex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,bacterial strain,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,cancer type,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Cell line,cell_line; cell_type; strain,cell_line,True
+sentence-transformers/all-MiniLM-L12-v2,cell line name,cell_line; cell_type,cell_line,True
+sentence-transformers/all-MiniLM-L12-v2,cell name,cell_line; cell_type,(none),False
+sentence-transformers/all-MiniLM-L12-v2,cell subtype,cell_line; cell_type,cell_type,True
+sentence-transformers/all-MiniLM-L12-v2,Cell Type,cell_line; cell_type,cell_type,True
+sentence-transformers/all-MiniLM-L12-v2,cell types,cell_line; cell_type,cell_type,True
+sentence-transformers/all-MiniLM-L12-v2,cell_line,cell_line; strain,cell_line,True
+sentence-transformers/all-MiniLM-L12-v2,cell_subtype,cell_line; cell_type,(none),False
+sentence-transformers/all-MiniLM-L12-v2,ArrayExpress-CELL_TYPE,cell_line; cell_type,cell_type,True
+sentence-transformers/all-MiniLM-L12-v2,cells,cell_line; cell_type,(none),False
+sentence-transformers/all-MiniLM-L12-v2,diabetes,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Disease,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,disease stage,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,disease state,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,disease status,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Disease_Simple,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Diseases,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,Ethnicity,ethnicity,ethnicity,True
+sentence-transformers/all-MiniLM-L12-v2,Etnics,ethnicity,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Gender,sex,sex,True
+sentence-transformers/all-MiniLM-L12-v2,Host disease,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host disease status,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host phenotype,phenotype,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host sex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host strain,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_age,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_age_unit,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_age_years,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_disease,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_gender,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_sex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_tissue,tissue,(none),False
+sentence-transformers/all-MiniLM-L12-v2,host_tissue_sampled,tissue,(none),False
+sentence-transformers/all-MiniLM-L12-v2,hostsex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,infected,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,infected with,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,Infection,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,infection agent,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,infection_or_colonization,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,inferred cell type,cell_line; cell_type,cell_type,True
+sentence-transformers/all-MiniLM-L12-v2,is tumor,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,katharoseq_strain,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,mouse strain,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,mouse_strain,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,organ,tissue,tissue,True
+sentence-transformers/all-MiniLM-L12-v2,organism phenotype,phenotype,phenotype,True
+sentence-transformers/all-MiniLM-L12-v2,pathology,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,pathovar,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,patient age at collection of tumor,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,patient sex,sex,(none),False
+sentence-transformers/all-MiniLM-L12-v2,patient tumor primary site,disease,tissue,False
+sentence-transformers/all-MiniLM-L12-v2,patient tumor type,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,ArrayExpress-PHENOTYPE,phenotype,phenotype,True
+sentence-transformers/all-MiniLM-L12-v2,plant_age,age,(none),False
+sentence-transformers/all-MiniLM-L12-v2,psoriasis,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,psoriaticskin,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,race,ethnicity,(none),False
+sentence-transformers/all-MiniLM-L12-v2,race/ethnicity,ethnicity,ethnicity,True
+sentence-transformers/all-MiniLM-L12-v2,sample phenotype,phenotype,(none),False
+sentence-transformers/all-MiniLM-L12-v2,Sex,sex,sex,True
+sentence-transformers/all-MiniLM-L12-v2,STRAIN,cell_line; strain,strain,True
+sentence-transformers/all-MiniLM-L12-v2,ArrayExpress-STRAIN_OR_LINE,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,StrainName,cell_line; strain,strain,True
+sentence-transformers/all-MiniLM-L12-v2,ArrayExpress-StrainOrLine,cell_line; strain,(none),False
+sentence-transformers/all-MiniLM-L12-v2,study disease,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,*tissue,tissue,tissue,True
+sentence-transformers/all-MiniLM-L12-v2,tissue disease state,disease,(none),False
+sentence-transformers/all-MiniLM-L12-v2,tissue source,tissue,(none),False
+sentence-transformers/all-MiniLM-L12-v2,tissue type,tissue,sample_type,False
+sentence-transformers/all-MiniLM-L12-v2,tissue_description,tissue,tissue,True
+sentence-transformers/all-MiniLM-L12-v2,tissue_type,tissue,sample_type,False
+sentence-transformers/all-MiniLM-L12-v2,tumor,disease,disease,True
+sentence-transformers/all-MiniLM-L12-v2,tumor site,disease; tissue,tissue,True
+sentence-transformers/all-MiniLM-L12-v2,tumor type,disease,disease,True

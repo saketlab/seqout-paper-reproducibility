@@ -1,0 +1,259 @@
+species,n_studies_affected
+Mus musculus,6186
+Homo sapiens,5992
+Rattus norvegicus,316
+Drosophila melanogaster,232
+Danio rerio,218
+Caenorhabditis elegans,166
+Saccharomyces cerevisiae,104
+Arabidopsis thaliana,96
+Gallus gallus,74
+Sus scrofa,73
+Bos taurus,49
+Macaca mulatta,34
+Candida albicans,22
+Synthetic construct,22
+Schizosaccharomyces pombe,17
+Macaca fascicularis,16
+Oryctolagus cuniculus,16
+Canis lupus familiaris,15
+Ovis aries,12
+Mus,12
+Capra hircus,8
+Equus caballus,8
+Apis mellifera,8
+Cavia porcellus,7
+Xenopus tropicalis,7
+Chlorocebus sabaeus,7
+Rattus,7
+Astyanax mexicanus,7
+Cricetulus griseus,6
+Salmo salar,6
+Gadus morhua,6
+Campylobacter jejuni,6
+Monodelphis domestica,5
+Severe acute respiratory syndrome coronavirus 2,5
+Nothobranchius furzeri,5
+Ciona robusta,5
+Anguilla anguilla,4
+Callithrix jacchus,4
+Oryzias latipes,4
+Pseudomonas aeruginosa,4
+Cryptococcus neoformans,4
+Mesocricetus auratus,4
+Oncorhynchus mykiss,4
+Chlamydomonas reinhardtii,3
+Plasmodium cynomolgi strain B,3
+Plasmodium knowlesi,3
+Pan troglodytes,3
+Escherichia coli,3
+Sus scrofa domesticus,3
+Ambystoma mexicanum,3
+Candida albicans SC5314,3
+Feces metagenome,3
+Anolis sagrei,3
+Plasmodium falciparum,3
+Dasypus novemcinctus,3
+Saccharomyces cerevisiae BY4741,3
+Homo,3
+Mustela putorius furo,3
+Oreochromis niloticus,3
+Solanum tuberosum,3
+Oncorhynchus tshawytscha,3
+Arabidopsis,3
+Micropterus salmoides,3
+Beta macrocarpa,2
+Plasmodium coatneyi,2
+Toxoplasma gondii,2
+Trichophyton rubrum,2
+Drosophila ananassae,2
+Drosophila erecta,2
+Drosophila miranda,2
+Drosophila pseudoobscura,2
+Drosophila sechellia,2
+Drosophila simulans,2
+Drosophila virilis,2
+Mycobacterium tuberculosis H37Rv,2
+Mycobacterium tuberculosis,2
+Streptococcus mutans,2
+Human gammaherpesvirus 8,2
+Xenopus laevis,2
+Meriones unguiculatus,2
+Scophthalmus maximus,2
+Larimichthys crocea,2
+Solanum lycopersicum,2
+Ictidomys tridecemlineatus,2
+Cyprinus carpio,2
+Cyanophage P-TIM40,2
+Parasynechococcus marenigrum WH 8102,2
+Synechococcus phage syn9,2
+Synechococcus sp. WH 7803,2
+Synechococcus sp. WH 8109,2
+Dromaius novaehollandiae,2
+Rhodopirellula baltica SH 1,2
+Unidentified plasmid,2
+Saccharomyces cerevisiae S288C,2
+Salmonella enterica subsp. enterica serovar Typhimurium,2
+Bactrocera dorsalis,2
+Nakaseomyces glabratus,2
+Komagataella phaffii,2
+Saccharomyces pastorianus,2
+Labrus bergylta,2
+Mustela putorius,2
+Coturnix japonica,2
+Salmonella enterica subsp. enterica serovar Enteritidis,2
+Salmonella enterica subsp. enterica serovar Gallinarum str. 287/91,2
+Salmonella enterica subsp. enterica serovar Typhimurium str. DT104,2
+Salmonella enterica subsp. enterica serovar Typhimurium str. LT2,2
+Salmonella enterica subsp. enterica serovar Typhimurium str. SL1344,2
+Coregonus clupeaformis,2
+Osmerus mordax,2
+Pyricularia oryzae KJ201,2
+Dictyostelium discoideum,2
+Plasmodium cynomolgi ceylonensis,1
+Brassica oleracea,1
+Arachis hypogaea,1
+Acinetobacter baumannii,1
+Gorilla gorilla,1
+Lachancea thermotolerans,1
+Drosophila mauritiana,1
+Drosophila mojavensis,1
+Drosophila persimilis,1
+Drosophila santomea,1
+Drosophila willistoni,1
+Drosophila yakuba,1
+Mycobacterium tuberculosis CDC1551,1
+Plasmodium falciparum 3D7,1
+Plasmodium yoelii yoelii 17XNL,1
+Sardinops sagax,1
+Scomber japonicus,1
+Mucor lusitanicus,1
+Aggregatibacter actinomycetemcomitans,1
+Bacteria,1
+Campylobacter rectus,1
+Capnocytophaga gingivalis,1
+Fusobacterium nucleatum subsp. nucleatum,1
+Porphyromonas gingivalis,1
+Prevotella intermedia,1
+Streptococcus gordonii,1
+Streptococcus intermedius,1
+Tannerella forsythia,1
+Treponema denticola,1
+Human gammaherpesvirus 4,1
+Anser cygnoides,1
+Micropogonias undulatus,1
+Vibrio vulnificus MO6-24/O,1
+Metallosphaera sedula,1
+Escherichia coli LF82,1
+Ochotona curzoniae,1
+Microbiota,1
+Human blood metagenome,1
+Pogona vitticeps,1
+Chlorocebus aethiops,1
+Yersinia pestis,1
+Hippocampus,1
+Apis mellifera ligustica,1
+Meleagris gallopavo,1
+Papio anubis,1
+Heterocephalus glaber,1
+Spalacopus cyanus,1
+Human immunodeficiency virus 1,1
+Leporidae,1
+Bos grunniens,1
+Bos grunniens x Bos taurus,1
+Gasterosteus aculeatus,1
+Candidozyma auris,1
+Influenza A virus,1
+Klebsiella pneumoniae,1
+Unidentified,1
+Hyalomma asiaticum,1
+Ornithorhynchus anatinus,1
+Brachypodium distachyon,1
+Mus musculus x Mus spretus,1
+Brassica rapa,1
+Alligator mississippiensis,1
+Zika virus,1
+Felis catus,1
+Mycobacterium leprae,1
+Vairimorpha ceranae,1
+Camelus dromedarius,1
+Didelphis virginiana,1
+Pseudomonas aeruginosa UCBPP-PA14,1
+Vitis vinifera,1
+Sclerotinia sclerotiorum,1
+Saccharomyces bayanus,1
+Human alphaherpesvirus 1,1
+Neurospora crassa,1
+Xanthomonas campestris pv. campestris,1
+Aspergillus fumigatus,1
+Nannospalax ehrenbergi,1
+Porphyromonas gingivalis ATCC 33277,1
+Aphyosemion australe,1
+Iconisemion striatum,1
+Peromyscus maniculatus,1
+Peromyscus maniculatus x Peromyscus polionotus,1
+Peromyscus polionotus,1
+Euprymna berryi,1
+Environmental samples,1
+Loxodonta africana,1
+Notamacropus eugenii,1
+Orycteropus afer,1
+Sarcophilus harrisii,1
+Paracentrotus lividus,1
+[haemophilus] ducreyi,1
+Pteropus alecto,1
+Acomys cahirinus,1
+Ceratitis capitata,1
+Zeugodacus cucurbitae,1
+Acipenser ruthenus,1
+Polypterus senegalus,1
+Canis lupus,1
+Streptomyces coelicolor,1
+Gallus,1
+Tilapia,1
+Salmonella enterica,1
+Caenorhabditis briggsae,1
+Piscirickettsia salmonis,1
+Auricularia auricula-judae,1
+Delphinapterus leucas,1
+Paraspadella gotoi,1
+Mouse gut metagenome,1
+Hylobates lar,1
+Symphalangus syndactylus,1
+Elephas maximus,1
+Procavia capensis,1
+Enterococcus faecalis,1
+Ictalurus furcatus,1
+Pseudomonas donghuensis,1
+Saccharomycotina,1
+Ctenopharyngodon idella,1
+Musculus,1
+Piaractus mesopotamicus,1
+Nicotiana tabacum,1
+Asterids,1
+Crocodylus moreletii,1
+Cephalotaxus harringtonia,1
+Oncorhynchus gorbuscha,1
+Cryptococcus deneoformans,1
+Tribolium castaneum,1
+Salvia,1
+Legionella pneumophila subsp. pneumophila str. Philadelphia 1,1
+Echinacea,1
+Colletotrichum gloeosporioides,1
+Anolis carolinensis,1
+Streptococcus uberis,1
+Bos indicus,1
+Fragaria x ananassa,1
+Bradyrhizobium japonicum,1
+Hepacivirus hominis,1
+Populus tremula,1
+Columba livia,1
+Dama dama,1
+Oryza sativa,1
+Anguilla marmorata,1
+Microtus ochrogaster,1
+Foxp3-gfp NOD mouse,1
+Homo Sapiens,1
+Mus musculus musculus,1
+Homo sapien,1
+Lepidium sativum,1

@@ -1,0 +1,10 @@
+attribute,embedding_capture,also_fuzz_reachable,fuzz_reachable,fuzz_only,projected_names
+disease,103,36,105,69,20000
+sample_type,240,39,57,18,20000
+genetic_modification,76,35,80,45,20000
+tissue,112,24,40,16,20000
+development_stage,96,33,47,14,20000
+cell_type,80,19,22,3,20000
+cell_line,46,14,20,6,20000
+age,97,5,15,10,20000
+phenotype,18,11,24,13,20000

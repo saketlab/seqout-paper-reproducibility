@@ -1,0 +1,8 @@
+subtype,label,example_value,n_hits
+short_day_month,short date (D-Mon),1-Mar,50597
+full_timestamp,full timestamp (with fabricated time),,0
+day_month_year_time,date+time (D-Mon-YYYY H:MM),,0
+numeric_mdy,slash date (M/D/YYYY or D/M/YYYY),2/3/2008,1300
+iso_date,ISO date (YYYY-MM-DD),2016-03-08,10
+short_mdy2digit,2-digit year (M/D/YY),08/08/08,90
+sci_notation,scientific notation (RIKEN clone IDs),9.33E+12,124

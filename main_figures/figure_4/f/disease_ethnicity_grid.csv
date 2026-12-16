@@ -1,0 +1,104 @@
+disease,disease_rank,ethnicity,ethnicity_rank,n,sexed,female,share,female_pct
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Caucasian / White / European,1,228,215,140,0.331395,65.1163
+glioblastoma,2,Caucasian / White / European,1,37,12,3,0.217647,25.0000
+colorectal cancer,3,Caucasian / White / European,1,94,89,33,0.114495,37.0787
+breast cancer,4,Caucasian / White / European,1,184,167,167,0.455446,100.0000
+hepatocellular carcinoma,5,Caucasian / White / European,1,16,16,4,0.032720,25.0000
+acute myeloid leukemia,6,Caucasian / White / European,1,70,21,8,0.209581,38.0952
+prostate cancer,7,Caucasian / White / European,1,167,2,0,0.321773,
+plasma cell myeloma,8,Caucasian / White / European,1,12,0,0,0.255319,
+COVID-19,9,Caucasian / White / European,1,447,447,276,0.564394,61.7450
+Crohn disease,10,Caucasian / White / European,1,462,461,187,0.529210,40.5640
+Alzheimer disease,11,Caucasian / White / European,1,193,193,130,0.950739,67.3575
+melanoma,12,Caucasian / White / European,1,164,162,71,0.926554,43.8272
+B-cell chronic lymphocytic leukemia,13,Caucasian / White / European,1,609,25,14,0.840000,56.0000
+ulcerative colitis,15,Caucasian / White / European,1,15,15,9,0.151515,60.0000
+psoriasis,16,Caucasian / White / European,1,41,23,9,0.891304,39.1304
+type 1 diabetes mellitus,17,Caucasian / White / European,1,156,156,81,0.439437,51.9231
+tuberculosis,18,Caucasian / White / European,1,116,116,12,0.195946,10.3448
+pancreatic ductal adenocarcinoma,19,Caucasian / White / European,1,5,5,1,0.500000,20.0000
+Parkinson disease,20,Caucasian / White / European,1,672,589,253,0.860435,42.9542
+medulloblastoma,21,Caucasian / White / European,1,40,40,7,0.597015,17.5000
+multiple sclerosis,22,Caucasian / White / European,1,56,46,34,0.533333,73.9130
+type 2 diabetes mellitus,24,Caucasian / White / European,1,14,14,1,0.083333,7.1429
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,East Asian,2,65,63,18,0.094477,28.5714
+glioblastoma,2,East Asian,2,76,32,10,0.447059,31.2500
+colorectal cancer,3,East Asian,2,208,208,87,0.253350,41.8269
+breast cancer,4,East Asian,2,21,19,19,0.051980,100.0000
+hepatocellular carcinoma,5,East Asian,2,102,97,8,0.208589,8.2474
+acute myeloid leukemia,6,East Asian,2,118,28,6,0.353293,21.4286
+plasma cell myeloma,8,East Asian,2,23,23,11,0.489362,47.8261
+COVID-19,9,East Asian,2,4,4,0,0.005051,
+Crohn disease,10,East Asian,2,98,98,63,0.112257,64.2857
+Alzheimer disease,11,East Asian,2,10,10,10,0.049261,100.0000
+ulcerative colitis,15,East Asian,2,23,23,15,0.232323,65.2174
+tuberculosis,18,East Asian,2,1,1,0,0.001689,
+gastric cancer,23,East Asian,2,138,138,54,0.405882,39.1304
+type 2 diabetes mellitus,24,East Asian,2,96,41,21,0.571429,51.2195
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Black / African American,3,1,0,0,0.001453,
+breast cancer,4,Black / African American,3,1,0,0,0.002475,
+hepatocellular carcinoma,5,Black / African American,3,11,11,0,0.022495,0.0000
+prostate cancer,7,Black / African American,3,122,0,0,0.235067,
+COVID-19,9,Black / African American,3,60,32,8,0.075758,25.0000
+Crohn disease,10,Black / African American,3,187,187,79,0.214204,42.2460
+B-cell chronic lymphocytic leukemia,13,Black / African American,3,116,0,0,0.160000,
+ulcerative colitis,15,Black / African American,3,33,33,11,0.333333,33.3333
+tuberculosis,18,Black / African American,3,42,42,24,0.070946,57.1429
+pancreatic ductal adenocarcinoma,19,Black / African American,3,5,5,2,0.500000,40.0000
+Parkinson disease,20,Black / African American,3,4,0,0,0.005122,
+medulloblastoma,21,Black / African American,3,5,5,2,0.074627,40.0000
+multiple sclerosis,22,Black / African American,3,4,4,0,0.038095,
+type 2 diabetes mellitus,24,Black / African American,3,1,1,1,0.005952,
+colorectal cancer,3,Not Hispanic or Latino,4,20,20,9,0.024361,45.0000
+breast cancer,4,Not Hispanic or Latino,4,2,2,2,0.004950,
+acute myeloid leukemia,6,Not Hispanic or Latino,4,35,35,18,0.104790,51.4286
+prostate cancer,7,Not Hispanic or Latino,4,104,0,0,0.200385,
+COVID-19,9,Not Hispanic or Latino,4,111,111,60,0.140152,54.0541
+Crohn disease,10,Not Hispanic or Latino,4,13,13,0,0.014891,0.0000
+acute lymphoblastic leukemia,14,Not Hispanic or Latino,4,19,19,7,0.395833,36.8421
+psoriasis,16,Not Hispanic or Latino,4,2,2,0,0.043478,
+type 1 diabetes mellitus,17,Not Hispanic or Latino,4,180,180,82,0.507042,45.5556
+Parkinson disease,20,Not Hispanic or Latino,4,11,11,4,0.014085,36.3636
+multiple sclerosis,22,Not Hispanic or Latino,4,36,36,22,0.342857,61.1111
+type 2 diabetes mellitus,24,Not Hispanic or Latino,4,1,1,1,0.005952,
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Asian,5,93,93,68,0.135174,73.1183
+colorectal cancer,3,Asian,5,5,5,4,0.006090,80.0000
+breast cancer,4,Asian,5,94,94,94,0.232673,100.0000
+hepatocellular carcinoma,5,Asian,5,64,64,8,0.130879,12.5000
+acute myeloid leukemia,6,Asian,5,26,24,12,0.077844,50.0000
+prostate cancer,7,Asian,5,47,46,0,0.090559,0.0000
+plasma cell myeloma,8,Asian,5,12,0,0,0.255319,
+COVID-19,9,Asian,5,14,14,5,0.017677,35.7143
+Crohn disease,10,Asian,5,1,1,0,0.001145,
+melanoma,12,Asian,5,10,10,2,0.056497,20.0000
+ulcerative colitis,15,Asian,5,28,28,9,0.282828,32.1429
+tuberculosis,18,Asian,5,2,2,0,0.003378,
+medulloblastoma,21,Asian,5,6,6,5,0.089552,83.3333
+gastric cancer,23,Asian,5,55,7,1,0.161765,14.2857
+type 2 diabetes mellitus,24,Asian,5,31,31,15,0.184524,48.3871
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Hispanic or Latino,6,2,2,1,0.002907,
+breast cancer,4,Hispanic or Latino,6,22,0,0,0.054455,
+hepatocellular carcinoma,5,Hispanic or Latino,6,6,6,1,0.012270,16.6667
+prostate cancer,7,Hispanic or Latino,6,6,0,0,0.011561,
+COVID-19,9,Hispanic or Latino,6,105,105,50,0.132576,47.6190
+Crohn disease,10,Hispanic or Latino,6,1,1,1,0.001145,
+melanoma,12,Hispanic or Latino,6,1,1,0,0.005650,
+acute lymphoblastic leukemia,14,Hispanic or Latino,6,28,28,12,0.583333,42.8571
+psoriasis,16,Hispanic or Latino,6,2,2,0,0.043478,
+type 1 diabetes mellitus,17,Hispanic or Latino,6,19,19,1,0.053521,5.2632
+tuberculosis,18,Hispanic or Latino,6,3,3,0,0.005068,
+Parkinson disease,20,Hispanic or Latino,6,92,92,28,0.117798,30.4348
+medulloblastoma,21,Hispanic or Latino,6,12,12,2,0.179104,16.6667
+multiple sclerosis,22,Hispanic or Latino,6,7,7,5,0.066667,71.4286
+gastric cancer,23,Hispanic or Latino,6,140,140,50,0.411765,35.7143
+type 2 diabetes mellitus,24,Hispanic or Latino,6,1,1,0,0.005952,
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Han Chinese,7,74,74,21,0.107558,28.3784
+colorectal cancer,3,Han Chinese,7,164,164,78,0.199756,47.5610
+breast cancer,4,Han Chinese,7,22,22,22,0.054455,100.0000
+hepatocellular carcinoma,5,Han Chinese,7,83,83,14,0.169734,16.8675
+psoriasis,16,Han Chinese,7,1,0,0,0.021739,
+gastric cancer,23,Han Chinese,7,7,7,7,0.020588,100.0000
+tuberculosis,18,Coloured,8,323,323,231,0.545608,71.5170
+"lung cancer (incl. adenocarcinoma, NSCLC)",1,Korean,9,224,37,11,0.325581,29.7297
+glioblastoma,2,Korean,9,52,52,20,0.305882,38.4615
+colorectal cancer,3,Taiwanese,10,216,216,94,0.263094,43.5185
