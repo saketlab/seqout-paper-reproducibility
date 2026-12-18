@@ -1,15 +1,21 @@
 #!/usr/bin/env -S uv run --with matplotlib --script
 import csv, pathlib
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mt
 
 HERE = pathlib.Path(__file__).resolve().parent
-rows = [(r["archive"], int(r["recovered"])) for r in csv.DictReader((HERE / "publication_recovered.csv").open())]
+rows = [
+    (r["archive"], int(r["recovered"]))
+    for r in csv.DictReader((HERE / "publication_recovered.csv").open())
+]
 rows = sorted((r for r in rows if r[1]), key=lambda r: -r[1])
 
-plt.rcParams.update({"font.family": "Arial", "pdf.fonttype": 42, "axes.edgecolor": "#999"})
+plt.rcParams.update(
+    {"font.family": "Arial", "pdf.fonttype": 42, "axes.edgecolor": "#999"}
+)
 fig = plt.figure(figsize=(270.75 / 72, 175.5 / 72))
 ax = fig.add_axes([0.16, 0.17, 0.82, 0.78])
 for x, (name, v) in enumerate(rows):

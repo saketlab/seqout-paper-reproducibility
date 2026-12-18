@@ -2,6 +2,7 @@
 import csv, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -16,11 +17,21 @@ EMBEDDINGS = {
     "NeuML/pubmedbert-base-embeddings": "pubmed-\nbert",
     "cambridgeltl/SapBERT-from-PubMedBERT-fulltext": "sapbert",
 }
-LLMS = {"glm4:9b": "glm4", "llama3-groq-tool-use:8b": "groq-tool", "hermes3:8b": "hermes3",
-        "llama3.1:8b": "llama31", "nemotron-3-nano:4b": "nemotron-nano", "phi4-mini": "phi4mini",
-        "qwen2.5:7b": "qwen25", "rnj-1": "rnj1"}
+LLMS = {
+    "glm4:9b": "glm4",
+    "llama3-groq-tool-use:8b": "groq-tool",
+    "hermes3:8b": "hermes3",
+    "llama3.1:8b": "llama31",
+    "nemotron-3-nano:4b": "nemotron-nano",
+    "phi4-mini": "phi4mini",
+    "qwen2.5:7b": "qwen25",
+    "rnj-1": "rnj1",
+}
 
-f1 = {(r["llm"], r["embedding"]): float(r["macro_f1"]) for r in csv.DictReader((HERE / "macro_f1.csv").open())}
+f1 = {
+    (r["llm"], r["embedding"]): float(r["macro_f1"])
+    for r in csv.DictReader((HERE / "macro_f1.csv").open())
+}
 llms = sorted(LLMS, key=lambda l: -np.median([f1[l, e] for e in EMBEDDINGS]))
 m = np.array([[f1[l, e] for e in EMBEDDINGS] for l in llms])
 

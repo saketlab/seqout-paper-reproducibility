@@ -1,6 +1,7 @@
 #!/usr/bin/env -S uv run --with matplotlib --script
 import csv, pathlib
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mt
@@ -22,13 +23,19 @@ combos = sorted(combos, key=lambda c: -c[1])[:TOP]
 plt.rcParams.update({"font.family": "Arial", "pdf.fonttype": 42})
 nrow, ncol = len(order), len(combos)
 fig = plt.figure(figsize=(5.2, 3.0))
-gs = fig.add_gridspec(2, 2, width_ratios=[1.3, ncol * 0.62], height_ratios=[2.6, nrow * 0.34],
-                      wspace=0.22, hspace=0.05)
+gs = fig.add_gridspec(
+    2,
+    2,
+    width_ratios=[1.3, ncol * 0.62],
+    height_ratios=[2.6, nrow * 0.34],
+    wspace=0.22,
+    hspace=0.05,
+)
 
 ax = fig.add_subplot(gs[0, 1])
 ax.bar(range(ncol), [n for _, n in combos], color=BLUE, width=0.62)
 ax.set_yscale("log")
-ax.set_ylim(1, 10 ** 6.2)
+ax.set_ylim(1, 10**6.2)
 ax.yaxis.set_major_locator(mt.LogLocator(numticks=8))
 ax.yaxis.set_minor_formatter(mt.NullFormatter())
 ax.set_ylabel("Projects (log scale)", fontsize=6)

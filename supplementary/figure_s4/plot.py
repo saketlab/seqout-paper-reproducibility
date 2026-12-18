@@ -2,6 +2,7 @@
 import csv, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.cm import ScalarMappable
@@ -19,8 +20,11 @@ MAX_ALPHA = 0.7
 DECADES = 4
 ARCHIVE_CENTRES = {"geo", "ebi", "arrayexpress"}
 
-locs = [r for r in csv.DictReader((HERE / "human_project_locations.csv").open())
-        if r["center_name"].strip().lower() not in ARCHIVE_CENTRES]
+locs = [
+    r
+    for r in csv.DictReader((HERE / "human_project_locations.csv").open())
+    if r["center_name"].strip().lower() not in ARCHIVE_CENTRES
+]
 lng = np.array([float(r["lng"]) for r in locs])
 lat = np.array([float(r["lat"]) for r in locs])
 w = np.array([float(r["n_projects"]) for r in locs])
@@ -47,14 +51,35 @@ ax.add_feature(cfeature.BORDERS, linewidth=0.2, edgecolor="#bdbdbd", zorder=3)
 t = ((Z - floor) / (Z.max() - floor)).filled(0)
 rgba = cmap(t)
 rgba[..., 3] = MAX_ALPHA * np.sqrt(t)
-ax.imshow(rgba, origin="lower", extent=[-180, 180, -90, 90], interpolation="bilinear",
-          transform=ccrs.PlateCarree(), zorder=1)
-ax.contour(xc, yc, Z, levels=levels, colors=THEME, linewidths=0.2, alpha=0.3,
-           negative_linestyles="solid", transform=ccrs.PlateCarree(), zorder=2)
+ax.imshow(
+    rgba,
+    origin="lower",
+    extent=[-180, 180, -90, 90],
+    interpolation="bilinear",
+    transform=ccrs.PlateCarree(),
+    zorder=1,
+)
+ax.contour(
+    xc,
+    yc,
+    Z,
+    levels=levels,
+    colors=THEME,
+    linewidths=0.2,
+    alpha=0.3,
+    negative_linestyles="solid",
+    transform=ccrs.PlateCarree(),
+    zorder=2,
+)
 ax.spines["geo"].set_linewidth(0.4)
 ax.spines["geo"].set_edgecolor("#9a9a9a")
 cax = ax.inset_axes([0.8, 0.05, 0.18, 0.025])
-cb = fig.colorbar(ScalarMappable(Normalize(floor, Z.max()), cmap), cax=cax, orientation="horizontal", alpha=MAX_ALPHA)
+cb = fig.colorbar(
+    ScalarMappable(Normalize(floor, Z.max()), cmap),
+    cax=cax,
+    orientation="horizontal",
+    alpha=MAX_ALPHA,
+)
 cb.set_ticks([floor, Z.max()], labels=["Low", "High"])
 cb.ax.tick_params(length=0, labelsize=7)
 cb.outline.set_linewidth(0.4)

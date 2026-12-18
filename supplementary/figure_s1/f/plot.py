@@ -1,14 +1,20 @@
 #!/usr/bin/env -S uv run --with matplotlib --script
 import csv, pathlib
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = pathlib.Path(__file__).resolve().parent
-rows = [(r["name"], int(r["samples"])) for r in csv.DictReader((HERE / "field_name_frequency.csv").open())
-        if r["name"].strip()][:10]
+rows = [
+    (r["name"], int(r["samples"]))
+    for r in csv.DictReader((HERE / "field_name_frequency.csv").open())
+    if r["name"].strip()
+][:10]
 
-plt.rcParams.update({"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42})
+plt.rcParams.update(
+    {"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42}
+)
 fig, ax = plt.subplots(figsize=(3.4, 0.6 + 0.153 * len(rows)))
 y = range(len(rows))
 ax.barh(list(y), [v / 1e6 for _, v in rows], color="#3f6fb5", height=0.7)

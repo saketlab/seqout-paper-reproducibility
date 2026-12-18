@@ -1,16 +1,31 @@
 #!/usr/bin/env -S uv run --with matplotlib --script
 import csv, pathlib
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.ticker
 
 HERE = pathlib.Path(__file__).resolve().parent
 ORDER = ["geo", "sra", "arrayexpress", "ena", "gsa", "dra", "gea"]
-LABEL = {"geo": "GEO", "sra": "SRA", "arrayexpress": "ArrayExpress", "ena": "ENA",
-         "gsa": "GSA", "dra": "DRA", "gea": "GEA"}
-COLOR = {"geo": "#0090ff", "sra": "#d65f5f", "ena": "#6acc64", "arrayexpress": "#956cb4",
-         "gsa": "#8c613c", "dra": "#82c6e2", "gea": "#ee854a"}
+LABEL = {
+    "geo": "GEO",
+    "sra": "SRA",
+    "arrayexpress": "ArrayExpress",
+    "ena": "ENA",
+    "gsa": "GSA",
+    "dra": "DRA",
+    "gea": "GEA",
+}
+COLOR = {
+    "geo": "#0090ff",
+    "sra": "#d65f5f",
+    "ena": "#6acc64",
+    "arrayexpress": "#956cb4",
+    "gsa": "#8c613c",
+    "dra": "#82c6e2",
+    "gea": "#ee854a",
+}
 DASH = {"ena": (3, 2), "gsa": (6, 3), "gea": (6, 3)}
 
 per_year = {db: {} for db in ORDER}
@@ -18,7 +33,9 @@ for r in csv.DictReader((HERE / "projects_per_month.csv").open()):
     yr = int(r["month"][:4])
     per_year[r["archive"]][yr] = per_year[r["archive"]].get(yr, 0) + int(r["projects"])
 
-plt.rcParams.update({"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42})
+plt.rcParams.update(
+    {"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42}
+)
 fig, ax = plt.subplots(figsize=(6.4, 3.8))
 for db in ORDER:
     x = list(range(min(per_year[db]), max(per_year[db]) + 1))
@@ -26,7 +43,7 @@ for db in ORDER:
     for yr in x:
         total += per_year[db].get(yr, 0)
         y.append(total)
-    line, = ax.plot(x, y, color=COLOR[db], lw=1.6, label=LABEL[db])
+    (line,) = ax.plot(x, y, color=COLOR[db], lw=1.6, label=LABEL[db])
     if db in DASH:
         line.set_dashes(DASH[db])
     ax.plot(x, y, ls="none", marker="o", ms=3.4, color=COLOR[db])

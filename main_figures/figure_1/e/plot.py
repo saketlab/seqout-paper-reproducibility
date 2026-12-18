@@ -2,21 +2,38 @@
 import csv, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.colors as mc
 
 HERE = pathlib.Path(__file__).resolve().parent
-ORDER = ["cell_line", "cell_type", "sample_type", "tissue", "disease",
-         "development_stage", "age", "genetic_modification", "phenotype"]
-LABEL = {"cell_line": "cell line", "cell_type": "cell type", "sample_type": "sample type",
-         "development_stage": "developmental\nstage", "genetic_modification": "genetic\nmodification"}
+ORDER = [
+    "cell_line",
+    "cell_type",
+    "sample_type",
+    "tissue",
+    "disease",
+    "development_stage",
+    "age",
+    "genetic_modification",
+    "phenotype",
+]
+LABEL = {
+    "cell_line": "cell line",
+    "cell_type": "cell type",
+    "sample_type": "sample type",
+    "development_stage": "developmental\nstage",
+    "genetic_modification": "genetic\nmodification",
+}
 
 pct = {}
 with open(HERE / "attribute_entanglement.csv") as fh:
     for r in csv.DictReader(fh):
         if r["pct_of_both"]:
-            pct[frozenset((r["attribute_a"], r["attribute_b"]))] = float(r["pct_of_both"])
+            pct[frozenset((r["attribute_a"], r["attribute_b"]))] = float(
+                r["pct_of_both"]
+            )
 
 rows, cols = ORDER[1:], ORDER[:-1]
 n = len(rows)
@@ -49,11 +66,15 @@ ax.tick_params(which="minor", length=0)
 for s in ax.spines.values():
     s.set_visible(False)
 
-cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.03, extend="min", extendfrac=0.06, extendrect=True)
+cb = fig.colorbar(
+    im, ax=ax, fraction=0.04, pad=0.03, extend="min", extendfrac=0.06, extendrect=True
+)
 cb.set_label("% derived from the same user-submitted field (log scale)", fontsize=5.5)
 cb.set_ticks([0.01, 0.1, 1, 10, 100])
 cb.set_ticklabels(["0.01", "0.1", "1", "10", "100"])
 cb.ax.tick_params(labelsize=5, length=2)
 cb.outline.set_visible(False)
-cb.ax.text(1.6, -0.03, "0", transform=cb.ax.transAxes, ha="left", va="center", fontsize=5)
+cb.ax.text(
+    1.6, -0.03, "0", transform=cb.ax.transAxes, ha="left", va="center", fontsize=5
+)
 fig.savefig(HERE / "figure_1e.pdf", bbox_inches="tight", transparent=True)

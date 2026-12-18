@@ -2,15 +2,18 @@
 import csv, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mt
 from matplotlib.colors import LinearSegmentedColormap
 
 HERE = pathlib.Path(__file__).resolve().parent
-SERIES = [("lexical", "Fuzzy string match", "#2e9e57"),
-          ("semantic", "Embedding similarity match", "#d6453d"),
-          ("combined", "Combined", "#3f6fb5")]
+SERIES = [
+    ("lexical", "Fuzzy string match", "#2e9e57"),
+    ("semantic", "Embedding similarity match", "#d6453d"),
+    ("combined", "Combined", "#3f6fb5"),
+]
 
 with open(HERE / "schema_clusterability_curves.csv") as fh:
     rows = list(csv.DictReader(fh))
@@ -21,8 +24,14 @@ plt.rcParams.update({"font.family": "Arial", "pdf.fonttype": 42})
 fig, ax = plt.subplots(figsize=(4.2, 3.0))
 top = col("nmi_combined")
 grad = LinearSegmentedColormap.from_list("g", ["#ffffff", "#cfe0f3"])
-img = ax.imshow(np.linspace(0, 1, 256).reshape(-1, 1), cmap=grad, aspect="auto",
-                extent=(k.min(), k.max(), 0, top.max()), origin="lower", zorder=0)
+img = ax.imshow(
+    np.linspace(0, 1, 256).reshape(-1, 1),
+    cmap=grad,
+    aspect="auto",
+    extent=(k.min(), k.max(), 0, top.max()),
+    origin="lower",
+    zorder=0,
+)
 poly = ax.fill_between(k, 0, top, color="none")
 img.set_clip_path(poly.get_paths()[0], transform=ax.transData)
 for key, label, c in SERIES:

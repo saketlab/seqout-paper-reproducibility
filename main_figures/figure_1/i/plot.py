@@ -2,6 +2,7 @@
 import csv, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
@@ -17,8 +18,14 @@ p = np.array([float(r["pct_affected"]) for r in rows])
 plt.rcParams.update({"font.family": "Arial", "pdf.fonttype": 42})
 fig, ax = plt.subplots(figsize=(3.0, 2.8))
 grad = LinearSegmentedColormap.from_list("g", ["#ffffff", "#9fbbe0"])
-img = ax.imshow(np.linspace(0, 1, 256).reshape(-1, 1), cmap=grad, aspect="auto",
-                extent=(y.min(), y.max(), 0, p.max()), origin="lower", zorder=0)
+img = ax.imshow(
+    np.linspace(0, 1, 256).reshape(-1, 1),
+    cmap=grad,
+    aspect="auto",
+    extent=(y.min(), y.max(), 0, p.max()),
+    origin="lower",
+    zorder=0,
+)
 poly = ax.fill_between(y, 0, p, color="none")
 img.set_clip_path(poly.get_paths()[0], transform=ax.transData)
 ax.plot(y, p, color=BLUE, lw=1.4, zorder=2)

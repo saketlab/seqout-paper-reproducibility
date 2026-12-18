@@ -6,13 +6,27 @@ from scipy.cluster.hierarchy import dendrogram, fcluster, linkage
 from scipy.spatial.distance import squareform
 from scipy.stats import rankdata
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = pathlib.Path(__file__).resolve().parent
-ATTRS = ["assay", "tissue", "sample_type", "development_stage", "disease",
-         "treatment", "genetic_modification", "sex", "age", "cell_type",
-         "cell_line", "strain", "phenotype", "ethnicity"]
+ATTRS = [
+    "assay",
+    "tissue",
+    "sample_type",
+    "development_stage",
+    "disease",
+    "treatment",
+    "genetic_modification",
+    "sex",
+    "age",
+    "cell_type",
+    "cell_line",
+    "strain",
+    "phenotype",
+    "ethnicity",
+]
 COLUMN = "disease"
 TOP = 9
 STREAMS = ["diagnosis", "tumors"]
@@ -29,7 +43,9 @@ n = len(names)
 
 S = np.maximum(
     process.cdist(names, names, scorer=fuzz.ratio, workers=-1, dtype=np.uint8),
-    process.cdist(names, names, scorer=fuzz.token_sort_ratio, workers=-1, dtype=np.uint8)
+    process.cdist(
+        names, names, scorer=fuzz.token_sort_ratio, workers=-1, dtype=np.uint8
+    ),
 ).astype(np.float32)
 Dlex, Dsem = 1.0 - S / 100.0, np.clip(1.0 - E @ E.T, 0, None)
 for D in (Dlex, Dsem):
@@ -93,7 +109,14 @@ fig.subplots_adjust(0.005, 0.005, 0.995, 0.995)
 for h in RINGS:
     t = np.linspace(a0, a0 + SPAN, 300)
     ax.plot(*xy(rad(h), t), color="#9fbbe0", lw=0.6, ls=(0, (2, 3)), zorder=0)
-    ax.text(*xy(rad(h), a0 - 5), f"{h:.1f}", ha="center", va="top", fontsize=6.5, color="#9a9a9a")
+    ax.text(
+        *xy(rad(h), a0 - 5),
+        f"{h:.1f}",
+        ha="center",
+        va="top",
+        fontsize=6.5,
+        color="#9a9a9a",
+    )
 
 
 def draw(t):
@@ -101,19 +124,36 @@ def draw(t):
         return
     rm = rad(t["h"])
     for c in t["kids"]:
-        ax.plot(*xy(np.array([rad(c["h"]), rm]), c["a"]), color="#3f6fb5", lw=0.7,
-                solid_capstyle="round", zorder=2)
+        ax.plot(
+            *xy(np.array([rad(c["h"]), rm]), c["a"]),
+            color="#3f6fb5",
+            lw=0.7,
+            solid_capstyle="round",
+            zorder=2,
+        )
         draw(c)
     b0, b1 = t["kids"][0]["a"], t["kids"][1]["a"]
-    ax.plot(*xy(rm, np.linspace(b0, b1, max(3, int(abs(b1 - b0) * 3)))), color="#3f6fb5", lw=0.7, zorder=2)
+    ax.plot(
+        *xy(rm, np.linspace(b0, b1, max(3, int(abs(b1 - b0) * 3)))),
+        color="#3f6fb5",
+        lw=0.7,
+        zorder=2,
+    )
 
 
 draw(root)
 for t in leaves:
     a = t["a"] % 360
     flip = 90 < a < 270
-    ax.text(*xy(R + 0.014, a), names[t["leaf"]], fontsize=FS, rotation=a + 180 if flip else a,
-            rotation_mode="anchor", ha="right" if flip else "left", va="center")
+    ax.text(
+        *xy(R + 0.014, a),
+        names[t["leaf"]],
+        fontsize=FS,
+        rotation=a + 180 if flip else a,
+        rotation_mode="anchor",
+        ha="right" if flip else "left",
+        va="center",
+    )
 ax.set_aspect("equal")
 ax.set_xlim(-1.50, 1.50)
 ax.set_ylim(-0.12, 1.50)

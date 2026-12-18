@@ -2,6 +2,7 @@
 import json, pathlib, re
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -13,7 +14,9 @@ CORRECT_C, TYPO_C = "#2e8b2e", "#a3222b"
 
 def load(kind, q):
     slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")
-    return set(json.loads((HERE / "search_results" / f"{kind}__{slug}.json").read_text()))
+    return set(
+        json.loads((HERE / "search_results" / f"{kind}__{slug}.json").read_text())
+    )
 
 
 rows = []
@@ -23,8 +26,16 @@ for q in QUERIES:
 native, overlap, seqout, seqout_all = map(np.array, zip(*rows))
 x, w = np.arange(len(QUERIES)), 0.28
 
-plt.rcParams.update({"font.family": "Arial", "font.size": 20, "xtick.labelsize": 20,
-                     "ytick.labelsize": 18, "legend.fontsize": 16, "pdf.fonttype": 42})
+plt.rcParams.update(
+    {
+        "font.family": "Arial",
+        "font.size": 20,
+        "xtick.labelsize": 20,
+        "ytick.labelsize": 18,
+        "legend.fontsize": 16,
+        "pdf.fonttype": 42,
+    }
+)
 fig, ax = plt.subplots(figsize=(10, 7.5))
 ax.bar(x - w, native, w, color=NATIVE_C, alpha=0.35, label="SRA")
 ax.bar(x - w, overlap, w, color=NATIVE_C, label="SRA ∩ Seqout")
@@ -32,8 +43,16 @@ ax.bar(x, seqout, w, color=SEQOUT_C, label="Seqout (SRA only)")
 ax.bar(x + w, seqout_all, w, color=SEQOUT_ALL_C, label="Seqout (all sources)")
 for xi, n, o in zip(x, native, overlap):
     if n:
-        ax.text(xi - w, n * 1.12, f"{o / n:.0%}", ha="center", va="bottom", fontsize=14,
-                color=NATIVE_C, fontweight="bold")
+        ax.text(
+            xi - w,
+            n * 1.12,
+            f"{o / n:.0%}",
+            ha="center",
+            va="bottom",
+            fontsize=14,
+            color=NATIVE_C,
+            fontweight="bold",
+        )
 ax.set_yscale("log")
 ax.set_ylabel("Datasets retrieved (log scale)")
 ax.set_xticks(x, QUERIES)

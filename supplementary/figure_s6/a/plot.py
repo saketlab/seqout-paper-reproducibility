@@ -1,8 +1,8 @@
-
 import csv
 from collections import defaultdict
 from pathlib import Path
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -38,23 +38,30 @@ MODELS = {
     "emilyalsentzer/Bio_ClinicalBERT": (768, "Biomedical"),
     "kamalkraj/BioSimCSE-BioLinkBERT-BASE": (768, "Biomedical"),
     "medicalai/ClinicalBERT": (768, "Biomedical"),
-    "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext": (768, "Biomedical"),
+    "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext": (
+        768,
+        "Biomedical",
+    ),
     "ncbi/MedCPT-Article-Encoder": (768, "Biomedical"),
     "thomas-sounack/BioClinical-ModernBERT-large": (1024, "Biomedical"),
 }
 CONDITIONS = {
     "juvenile_idiopathic_arthritis": "Juvenile idiopathic arthritis",
     "triple_negative_breast_carcinoma": "Triple-negative breast carcinoma",
-    "down_syndrome": "Down syndrome", "bipolar_disorder": "Bipolar disorder",
-    "parkinson_disease": "Parkinson's disease", "neuroblastoma": "Neuroblastoma",
+    "down_syndrome": "Down syndrome",
+    "bipolar_disorder": "Bipolar disorder",
+    "parkinson_disease": "Parkinson's disease",
+    "neuroblastoma": "Neuroblastoma",
 }
 RATIOS = ["1", "2", "5", "10", "100", "300", "all"]
 N_TOP = 6
 
 
 def load():
-    auprc = {(r["model"], r["condition"], r["imbalance_ratio"]): float(r["auprc"])
-             for r in csv.DictReader((HERE / "auprc.csv").open())}
+    auprc = {
+        (r["model"], r["condition"], r["imbalance_ratio"]): float(r["auprc"])
+        for r in csv.DictReader((HERE / "auprc.csv").open())
+    }
     models = sorted({m for m, _, _ in auprc})
     ranks = defaultdict(list)
     for c in CONDITIONS:
@@ -62,7 +69,9 @@ def load():
         for m, s in zip(models, scores):
             ranks[m].append(1 + sum(t > s for t in scores))
     median_rank = {m: float(np.median(ranks[m])) for m in models}
-    median_auprc = {m: float(np.median([auprc[m, c, "all"] for c in CONDITIONS])) for m in models}
+    median_auprc = {
+        m: float(np.median([auprc[m, c, "all"] for c in CONDITIONS])) for m in models
+    }
     order = sorted(models, key=lambda m: (median_rank[m], -median_auprc[m]))
     return auprc, order, median_rank
 
@@ -74,8 +83,14 @@ def size(d):
 def panel_a(fig, order, median_rank):
     ax = fig.subplots()
     y = np.arange(len(order))[::-1]
-    ax.scatter([median_rank[m] for m in order], y, s=[size(MODELS[m][0]) for m in order],
-               c=[TYPE_C[MODELS[m][1]] for m in order], linewidths=0, zorder=3)
+    ax.scatter(
+        [median_rank[m] for m in order],
+        y,
+        s=[size(MODELS[m][0]) for m in order],
+        c=[TYPE_C[MODELS[m][1]] for m in order],
+        linewidths=0,
+        zorder=3,
+    )
     ax.set_yticks(y, order, fontsize=17)
     ax.tick_params(axis="x", labelsize=17)
     ax.tick_params(length=0)
@@ -86,14 +101,45 @@ def panel_a(fig, order, median_rank):
     ax.set_axisbelow(True)
     ax.spines[["top", "right", "left"]].set_visible(False)
     ax.spines["bottom"].set_color("#cccccc")
-    type_h = [Line2D([], [], marker="o", ls="", color=c, markersize=6, label=t) for t, c in TYPE_C.items()]
-    leg = ax.legend(handles=type_h, title="Data source type", loc="upper left", bbox_to_anchor=(1.02, 0.93),
-                    frameon=False, alignment="left", fontsize=16, title_fontsize=16)
+    type_h = [
+        Line2D([], [], marker="o", ls="", color=c, markersize=6, label=t)
+        for t, c in TYPE_C.items()
+    ]
+    leg = ax.legend(
+        handles=type_h,
+        title="Data source type",
+        loc="upper left",
+        bbox_to_anchor=(1.02, 0.93),
+        frameon=False,
+        alignment="left",
+        fontsize=16,
+        title_fontsize=16,
+    )
     ax.add_artist(leg)
     dims = sorted({MODELS[m][0] for m in order})
-    size_h = [Line2D([], [], marker="o", ls="", color="grey", markersize=size(d) ** 0.5, label=str(d)) for d in dims]
-    ax.legend(handles=size_h, title="Embedding size", loc="upper left", bbox_to_anchor=(1.02, 0.75),
-              frameon=False, alignment="left", fontsize=16, title_fontsize=16, labelspacing=0.55)
+    size_h = [
+        Line2D(
+            [],
+            [],
+            marker="o",
+            ls="",
+            color="grey",
+            markersize=size(d) ** 0.5,
+            label=str(d),
+        )
+        for d in dims
+    ]
+    ax.legend(
+        handles=size_h,
+        title="Embedding size",
+        loc="upper left",
+        bbox_to_anchor=(1.02, 0.75),
+        frameon=False,
+        alignment="left",
+        fontsize=16,
+        title_fontsize=16,
+        labelspacing=0.55,
+    )
 
 
 plt.rcParams.update({"font.family": "Arial", "font.size": 16, "pdf.fonttype": 42})

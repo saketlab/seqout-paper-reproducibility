@@ -1,8 +1,8 @@
-
 import csv
 from collections import defaultdict
 from pathlib import Path
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -38,23 +38,30 @@ MODELS = {
     "emilyalsentzer/Bio_ClinicalBERT": (768, "Biomedical"),
     "kamalkraj/BioSimCSE-BioLinkBERT-BASE": (768, "Biomedical"),
     "medicalai/ClinicalBERT": (768, "Biomedical"),
-    "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext": (768, "Biomedical"),
+    "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext": (
+        768,
+        "Biomedical",
+    ),
     "ncbi/MedCPT-Article-Encoder": (768, "Biomedical"),
     "thomas-sounack/BioClinical-ModernBERT-large": (1024, "Biomedical"),
 }
 CONDITIONS = {
     "juvenile_idiopathic_arthritis": "Juvenile idiopathic arthritis",
     "triple_negative_breast_carcinoma": "Triple-negative breast carcinoma",
-    "down_syndrome": "Down syndrome", "bipolar_disorder": "Bipolar disorder",
-    "parkinson_disease": "Parkinson's disease", "neuroblastoma": "Neuroblastoma",
+    "down_syndrome": "Down syndrome",
+    "bipolar_disorder": "Bipolar disorder",
+    "parkinson_disease": "Parkinson's disease",
+    "neuroblastoma": "Neuroblastoma",
 }
 RATIOS = ["1", "2", "5", "10", "100", "300", "all"]
 N_TOP = 6
 
 
 def load():
-    auprc = {(r["model"], r["condition"], r["imbalance_ratio"]): float(r["auprc"])
-             for r in csv.DictReader((HERE / "auprc.csv").open())}
+    auprc = {
+        (r["model"], r["condition"], r["imbalance_ratio"]): float(r["auprc"])
+        for r in csv.DictReader((HERE / "auprc.csv").open())
+    }
     models = sorted({m for m, _, _ in auprc})
     ranks = defaultdict(list)
     for c in CONDITIONS:
@@ -62,7 +69,9 @@ def load():
         for m, s in zip(models, scores):
             ranks[m].append(1 + sum(t > s for t in scores))
     median_rank = {m: float(np.median(ranks[m])) for m in models}
-    median_auprc = {m: float(np.median([auprc[m, c, "all"] for c in CONDITIONS])) for m in models}
+    median_auprc = {
+        m: float(np.median([auprc[m, c, "all"] for c in CONDITIONS])) for m in models
+    }
     order = sorted(models, key=lambda m: (median_rank[m], -median_auprc[m]))
     return auprc, order, median_rank
 
@@ -81,7 +90,13 @@ def panel_b(fig, auprc, order):
         for m in order[N_TOP:]:
             ax.plot(x, [auprc[m, c, r] for r in RATIOS], color="#b0b0b0", linewidth=0.8)
         for m in reversed(top):
-            ax.plot(x, [auprc[m, c, r] for r in RATIOS], color=colours[m], linewidth=1.8, label=m)
+            ax.plot(
+                x,
+                [auprc[m, c, r] for r in RATIOS],
+                color=colours[m],
+                linewidth=1.8,
+                label=m,
+            )
         ax.set_title(title)
         ax.set_xticks(x, RATIOS)
         ax.set_ylim(0, 1.05)

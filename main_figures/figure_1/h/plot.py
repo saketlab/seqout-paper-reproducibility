@@ -1,13 +1,18 @@
 #!/usr/bin/env -S uv run --with matplotlib --script
 import csv, pathlib
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = pathlib.Path(__file__).resolve().parent
-LABEL = {"short_day_month": "short\ndate", "numeric_mdy": "slash\ndate",
-         "sci_notation": "scientific\nnotation", "short_mdy2digit": "2-digit year",
-         "iso_date": "ISO Date"}
+LABEL = {
+    "short_day_month": "short\ndate",
+    "numeric_mdy": "slash\ndate",
+    "sci_notation": "scientific\nnotation",
+    "short_mdy2digit": "2-digit year",
+    "iso_date": "ISO Date",
+}
 
 with open(HERE / "specimen_examples.csv") as fh:
     rows = [r for r in csv.DictReader(fh) if int(r["n_hits"]) > 0]

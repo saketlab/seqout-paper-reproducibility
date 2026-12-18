@@ -2,6 +2,7 @@
 import csv, math, pathlib
 import numpy as np
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.colors
@@ -11,8 +12,10 @@ HERE = pathlib.Path(__file__).resolve().parent
 ORGS = ["Homo sapiens", "Mus musculus"]
 LAST = {"tissue_system": ["Other tissue"], "assay_family": ["Other"]}
 
-n = {(r["organism"], r["tissue_system"], r["assay_family"]): int(r["samples"])
-     for r in csv.DictReader((HERE / "tissue_assay_counts.csv").open())}
+n = {
+    (r["organism"], r["tissue_system"], r["assay_family"]): int(r["samples"])
+    for r in csv.DictReader((HERE / "tissue_assay_counts.csv").open())
+}
 
 
 def order(axis):
@@ -25,7 +28,9 @@ def order(axis):
 
 
 def fmt(v):
-    return f"{v / 1e6:.1f}M" if v >= 1e6 else f"{v / 1e3:.0f}k" if v >= 1e3 else f"{v:.0f}"
+    return (
+        f"{v / 1e6:.1f}M" if v >= 1e6 else f"{v / 1e3:.0f}k" if v >= 1e3 else f"{v:.0f}"
+    )
 
 
 systems, assays = order("tissue_system"), order("assay_family")
@@ -34,9 +39,16 @@ norm = matplotlib.colors.LogNorm(vmin=1, vmax=hi)
 cmap = plt.get_cmap("YlGnBu").copy()
 cmap.set_bad("#f2f2f2")
 
-plt.rcParams.update({"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42})
-fig, axes = plt.subplots(1, 2, figsize=(10.4, 0.9 + 0.32 * len(systems)), sharey=True,
-                         gridspec_kw={"wspace": 0.05})
+plt.rcParams.update(
+    {"font.family": "Arial", "text.color": "#1a1a1a", "pdf.fonttype": 42}
+)
+fig, axes = plt.subplots(
+    1,
+    2,
+    figsize=(10.4, 0.9 + 0.32 * len(systems)),
+    sharey=True,
+    gridspec_kw={"wspace": 0.05},
+)
 for ax, o in zip(axes, ORGS):
     M = np.array([[n.get((o, s, a), 0) for a in assays] for s in systems], float)
     im = ax.imshow(np.ma.masked_equal(M, 0), cmap=cmap, norm=norm, aspect="auto")
@@ -44,8 +56,15 @@ for ax, o in zip(axes, ORGS):
         for j in range(len(assays)):
             if M[i, j]:
                 dark = math.log10(M[i, j]) > 0.62 * math.log10(hi)
-                ax.text(j, i, fmt(M[i, j]), ha="center", va="center", fontsize=5.8,
-                        color="white" if dark else "#333")
+                ax.text(
+                    j,
+                    i,
+                    fmt(M[i, j]),
+                    ha="center",
+                    va="center",
+                    fontsize=5.8,
+                    color="white" if dark else "#333",
+                )
     ax.set_xticks(range(len(assays)), assays, rotation=45, ha="right", fontsize=7.5)
     ax.set_yticks(range(len(systems)), systems, fontsize=8)
     ax.set_xticks(np.arange(-0.5, len(assays)), minor=True)

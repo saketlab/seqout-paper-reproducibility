@@ -26,7 +26,9 @@ z = np.load(HERE / "schema_clusterability.npz", allow_pickle=True)
 names, lab, E = list(z["names"]), z["lab"], z["E"]
 S = np.maximum(
     process.cdist(names, names, scorer=fuzz.ratio, workers=-1, dtype=np.uint8),
-    process.cdist(names, names, scorer=fuzz.token_sort_ratio, workers=-1, dtype=np.uint8)
+    process.cdist(
+        names, names, scorer=fuzz.token_sort_ratio, workers=-1, dtype=np.uint8
+    ),
 ).astype(np.float32)
 Dlex = 1.0 - S / 100.0
 Dsem = np.clip(1.0 - E @ E.T, 0, None)
